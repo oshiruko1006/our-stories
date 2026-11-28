@@ -4,22 +4,23 @@
   "yomi": "いわしとひいらぎ",
   "people": [
     {
-      "id": "char-import-14694192-1",
-      "label": "HO1",
-      "name": "文　撫子",
-      "csUrl": "https://iachara.com/view/14694192",
-      "reading": "かざり なでしこ",
-      "job": "教祖",
-      "age": "19",
       "gender": "女",
-      "height": "158",
-      "weight": "56",
-      "hair": "ピンク",
       "eyes": "ピンク",
-      "birthday": "9月12日",
-      "likes": "花、お喋り",
-      "dislikes": "勉強、教祖らしく大人しくしていること",
+      "hair": "ピンク",
       "color": "#FFE4E1",
+      "family": "なし",
+      "height": "158",
+      "name": "文　撫子",
+      "partnerAddress": "菖蒲くん、菖蒲（信者の前）",
+      "reading": "かざり なでしこ",
+      "colorName": "ミスティローズ",
+      "dislikes": "勉強、教祖らしく大人しくしていること",
+      "label": "HO1",
+      "weight": "56",
+      "id": "char-import-14694192-1",
+      "likes": "花、お喋り",
+      "birthday": "9月12日",
+      "job": "教祖",
       "stats": {
         "STR": 12,
         "CON": 13,
@@ -30,27 +31,26 @@
         "INT": 12,
         "EDU": 13
       },
-      "colorName": "ミスティローズ",
-      "family": "なし",
-      "partnerAddress": "菖蒲くん、菖蒲（信者の前）"
+      "age": "19",
+      "csUrl": "https://iachara.com/view/14694192"
     },
     {
-      "id": "char-import-14694192-2",
-      "label": "HO2",
-      "name": "聖　菖蒲",
-      "csUrl": "https://iachara.com/view/14692908",
-      "reading": "ひじり あやめ",
-      "job": "宗教家",
-      "age": "28",
       "gender": "男",
-      "height": "183",
-      "weight": "77",
-      "hair": "黒",
       "eyes": "菖蒲",
-      "birthday": "6月6日",
-      "likes": "撫子",
-      "dislikes": "勉強",
+      "hair": "黒",
       "color": "#674196",
+      "height": "183",
+      "name": "聖　菖蒲",
+      "partnerAddress": "教祖様、撫子",
+      "reading": "ひじり あやめ",
+      "colorName": "菖蒲色（しょうぶいろ）",
+      "dislikes": "勉強",
+      "label": "HO2",
+      "weight": "77",
+      "id": "char-import-14694192-2",
+      "likes": "撫子",
+      "birthday": "6月6日",
+      "job": "宗教家",
       "stats": {
         "STR": 14,
         "CON": 15,
@@ -61,9 +61,13 @@
         "INT": 14,
         "EDU": 13
       },
-      "colorName": "菖蒲色（しょうぶいろ）"
+      "age": "28",
+      "csUrl": "https://iachara.com/view/14692908"
     }
   ],
+  "relationship": {
+    "type": "幼馴染"
+  },
   "stills": [],
   "records": []
 }
