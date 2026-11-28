@@ -13,7 +13,7 @@
       "label": "HO1",
       "weight": "73",
       "id": "char-import-4557130-1",
-      "likes": "自分が好きでやったことで人に喜んでもらうこと",
+      "likes": "自分の作ったお菓子、喜んでもらうこと",
       "birthday": "12月23日",
       "job": "パティシエ/オーナーシェフ",
       "stats": {
@@ -26,7 +26,12 @@
         "INT": 16,
         "EDU": 17
       },
-      "csUrl": "https://iachara.com/view/4557130"
+      "csUrl": "https://iachara.com/view/4557130",
+      "color": "#E6B422",
+      "colorName": "金色",
+      "dislikes": "予定が崩されること",
+      "family": "？？？",
+      "partnerAddress": "雄一郎くん、雄一郎"
     },
     {
       "gender": "男",

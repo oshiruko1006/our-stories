@@ -30,7 +30,9 @@
         "INT": 12,
         "EDU": 13
       },
-      "colorName": "ミスティローズ"
+      "colorName": "ミスティローズ",
+      "family": "なし",
+      "partnerAddress": "菖蒲くん、菖蒲（信者の前）"
     },
     {
       "id": "char-import-14694192-2",
