@@ -6,13 +6,18 @@
     {
       "gender": "男",
       "color": "#9E3D3F",
+      "family": "父、母、弟（5歳下）、愛犬",
       "height": "186",
       "name": "百合　義司",
+      "partnerAddress": "先生、柴咲",
       "reading": "ゆり　よしかず",
+      "colorName": "蘇枋",
+      "dislikes": "話の通じない相手、煙草",
       "crop": "{\"x\":0.28,\"y\":-4.72,\"z\":0.86}",
       "label": "HO1",
       "id": "char-import-3430112-1",
       "image": "/images/百合.png",
+      "likes": "優秀な人、素直な子供、一品料理",
       "birthday": "7月24日",
       "job": "刑事",
       "songs": [
@@ -43,12 +48,7 @@
         "EDU": 16
       },
       "age": "35",
-      "csUrl": "https://iachara.com/view/3430112",
-      "colorName": "蘇枋",
-      "likes": "優秀な人、素直な子供、一品料理",
-      "dislikes": "話の通じない相手、煙草",
-      "family": "父、母、弟（5歳下）、愛犬",
-      "partnerAddress": "先生、柴咲"
+      "csUrl": "https://iachara.com/view/3430112"
     },
     {
       "gender": "男",
@@ -57,7 +57,9 @@
       "color": "#9079AD",
       "height": "177",
       "name": "柴咲　竜胆",
+      "partnerAddress": "義司さん",
       "reading": "しばさき りんどう",
+      "colorName": "竜胆色",
       "dislikes": "脂っこいもの",
       "crop": "{\"x\":-3.06,\"y\":-11.11,\"z\":0.84}",
       "label": "HO2",
@@ -78,10 +80,12 @@
         "EDU": 15
       },
       "age": "28",
-      "csUrl": "https://iachara.com/view/3430031",
-      "colorName": "竜胆色"
+      "csUrl": "https://iachara.com/view/3430031"
     }
   ],
+  "relationship": {
+    "type": "医者と患者"
+  },
   "songs": [
     {
       "url": "https://www.youtube.com/watch?v=Fj0gkJ3Thqc",
