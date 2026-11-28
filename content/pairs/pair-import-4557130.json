@@ -7,9 +7,14 @@
       "gender": "男",
       "eyes": "黒",
       "hair": "黒",
+      "color": "#E6B422",
+      "family": "？？？",
       "height": "184",
       "name": "天ヶ谷　宏介",
+      "partnerAddress": "雄一郎くん、雄一郎",
       "reading": "あまがや　こうすけ",
+      "colorName": "金色",
+      "dislikes": "予定が崩されること",
       "label": "HO1",
       "weight": "73",
       "id": "char-import-4557130-1",
@@ -26,12 +31,7 @@
         "INT": 16,
         "EDU": 17
       },
-      "csUrl": "https://iachara.com/view/4557130",
-      "color": "#E6B422",
-      "colorName": "金色",
-      "dislikes": "予定が崩されること",
-      "family": "？？？",
-      "partnerAddress": "雄一郎くん、雄一郎"
+      "csUrl": "https://iachara.com/view/4557130"
     },
     {
       "gender": "男",
@@ -40,6 +40,7 @@
       "color": "#647B55",
       "height": "172",
       "name": "榊　雄一郎",
+      "partnerAddress": "天ヶ谷さん、オーナー",
       "reading": "さかき ゆういちろう",
       "colorName": "アイビーグリーン",
       "dislikes": "運動、勉強（特に数学）",
@@ -75,6 +76,9 @@
       "csUrl": "https://iachara.com/view/5126965"
     }
   ],
+  "relationship": {
+    "type": "雇用関係→恋人？"
+  },
   "stills": [],
   "records": []
 }
