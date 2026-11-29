@@ -243,7 +243,7 @@
 #os-audit .audit-name{font-size:14px;font-weight:600;overflow-wrap:anywhere}#os-audit .audit-scenario{font-size:11px;color:var(--audit-muted);margin-top:2px;overflow-wrap:anywhere}
 #os-audit .audit-edit{font-size:11px;text-decoration:none;color:var(--audit-ink);border:1px solid var(--audit-line);border-radius:5px;padding:7px 9px;background:var(--audit-paper);white-space:nowrap}
 #os-audit .audit-tags{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px}#os-audit .audit-tag{font-size:10px;line-height:1.45;background:var(--audit-soft);color:var(--audit-ink);padding:3px 7px;border-radius:4px}#os-audit .audit-tag.is-selected{outline:1px solid var(--audit-accent);font-weight:600}
-#os-audit .audit-empty{font-size:13px;color:var(--audit-muted);padding:20px 0;text-align:center}#os-audit :focus-visible,#os-audit-launch:focus-visible{outline:2px solid var(--audit-accent);outline-offset:2px}
+#os-audit .audit-group{font-size:12px;font-weight:600;color:var(--audit-muted);margin:16px 0 4px;padding-bottom:5px;border-bottom:1px solid var(--audit-line)}#os-audit .audit-empty{font-size:13px;color:var(--audit-muted);padding:20px 0;text-align:center}#os-audit :focus-visible,#os-audit-launch:focus-visible{outline:2px solid var(--audit-accent);outline-offset:2px}
 @media(max-width:500px){#os-audit{width:calc(100% - 16px);max-height:calc(100dvh - 16px)}#os-audit .audit-head{padding:12px}#os-audit .audit-body{padding:5px 12px 14px}#os-audit h2{font-size:15px}#os-audit .audit-tools{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:5px}#os-audit input,#os-audit select,#os-audit .audit-refresh{padding:8px 5px;font-size:11px}#os-audit-launch{left:max(12px,env(safe-area-inset-left));bottom:max(12px,calc(env(safe-area-inset-bottom) + 6px))}}
 </style></head><body><script src="https://unpkg.com/decap-cms@3.18.0/dist/decap-cms.js"></script><script>/* Decap 3.18 mobile editor layout experiment; no entry data or actions changed. */
 (function () {
@@ -367,6 +367,7 @@ const statsKeys=['STR','CON','POW','DEX','APP','SIZ','INT','EDU'];
 const fields=[
  ['reading','ふりがな'],['color','イメージカラー'],['colorName','色の名前'],['image','立ち絵'],['birthday','誕生日'],['age','年齢'],['height','身長'],['weight','体重'],['job','職業'],['gender','性別'],['origin','出身'],['hair','髪の色'],['eyes','瞳の色'],['skin','肌の色'],['family','家族構成'],['likes','好き'],['dislikes','苦手'],['stats','能力値'],['csUrl','CSリンク'],['partnerAddress','相手の呼び方']
 ];
+const pairFields=[['relationship','関係性']];
 const textValue=v=>String(v??'').normalize('NFKC').trim();
 function blank(v){return /^(?:|[-—–―]+|[?？]+|未設定|未登録|不明)$/.test(textValue(v))}
 function missing(p,k){
@@ -378,6 +379,10 @@ function missing(p,k){
 function rowsFrom(data){
  if(!data||!Array.isArray(data.stories))throw Error('invalid data');
  return data.stories.flatMap(s=>Array.isArray(s.people)&&s.id?s.people.filter(p=>p&&p.id).map(p=>({id:p.id,pairId:s.id,name:p.name||'名前未入力',reading:p.reading||'',scenario:s.scenario||'シナリオ名未入力',gaps:fields.filter(([k])=>missing(p,k)).map(([k])=>k)})):[]);
+}
+function pairRowsFrom(data){
+ if(!data||!Array.isArray(data.stories))throw Error('invalid data');
+ return data.stories.filter(s=>s&&s.id).map(s=>({id:s.id,pairId:s.id,name:(Array.isArray(s.people)?s.people.map(p=>p?.name||'名前未入力'):[]).join(' × ')||'探索者未登録',reading:(Array.isArray(s.people)?s.people.map(p=>p?.reading||''):[]).join(' '),scenario:s.scenario||'シナリオ名未入力',kind:'pair',gaps:blank(s.relationship?.type)?['relationship']:[]}));
 }
 const searchText=v=>textValue(v).toLowerCase();
 function filtered(rows,key,query){
@@ -395,31 +400,37 @@ const close=el('button','audit-close','×');close.type='button';close.setAttribu
 const tools=el('div','audit-tools'),select=el('select');select.setAttribute('aria-label','未入力項目で絞り込む');const search=el('input');search.type='search';search.placeholder='探索者・シナリオ名';search.setAttribute('aria-label','探索者・シナリオ名で検索');const refresh=el('button','audit-refresh','更新');refresh.type='button';
 tools.append(select,search,refresh);const summary=el('div','audit-summary');summary.setAttribute('role','status');summary.setAttribute('aria-live','polite');header.append(title,tools,summary);
 const body=el('div','audit-body'),note=el('p','audit-note','公開済みのデータをチェックします。CMSで保存した変更はデプロイ後に反映されます。任意項目も含め、空欄は未入力として表示します。'),results=el('div');body.append(note,results);dialog.append(header,body);document.body.append(launch,dialog);
-let rows=[],status='idle',request=0;
+let rows=[],pairRows=[],status='idle',request=0;
 function setOptions(){
  const selected=select.value||'all';
- const options=[['all','すべて',rows.filter(r=>r.gaps.length).length],...fields.map(([k,l])=>[k,l,rows.filter(r=>r.gaps.includes(k)).length])];
- select.replaceChildren(...options.map(([k,l,n])=>{const o=el('option','',l+(status==='ready'?'（'+n+'）':''));o.value=k;return o}));select.value=selected;
+ const options=[['all','すべて',null],...fields.map(([k,l])=>[k,l,rows.filter(r=>r.gaps.includes(k)).length+'人']),...pairFields.map(([k,l])=>[k,l,pairRows.filter(r=>r.gaps.includes(k)).length+'ペア'])];
+ select.replaceChildren(...options.map(([k,l,n])=>{const o=el('option','',l+(status==='ready'&&n!==null?'（'+n+'）':''));o.value=k;return o}));select.value=selected;
 }
 function render(){
  results.replaceChildren();summary.replaceChildren();
  if(status!=='ready'){summary.textContent=status==='loading'?'読み込み中…':'読み込めませんでした。更新を押して再試行してください。';return;}
- const key=select.value||'all',list=filtered(rows,key,search.value),total=rows.filter(r=>r.gaps.length).length;
- summary.append(el('strong','',String(list.length)+'人'),el('span','','表示中 / 未入力あり '+total+'人・全 '+rows.length+'人'));
- if(!list.length){results.append(el('p','audit-empty','該当する探索者はいません。'));return;}
+ const key=select.value||'all',list=filtered(rows,key,search.value),pairs=filtered(pairRows,key,search.value),total=rows.filter(r=>r.gaps.length).length,pairTotal=pairRows.filter(r=>r.gaps.length).length;
+ const isPair=pairFields.some(([k])=>k===key);
+ const display=key==='all'?list.length+'人・'+pairs.length+'ペア':isPair?pairs.length+'ペア':list.length+'人';
+ summary.append(el('strong','',display),el('span','','表示中 / '+(isPair?'未入力あり '+pairTotal+'ペア・全 '+pairRows.length+'ペア':key==='all'?'全 '+rows.length+'人・'+pairRows.length+'ペア':'未入力あり '+total+'人・全 '+rows.length+'人')));
+ if(!list.length&&!pairs.length){results.append(el('p','audit-empty','該当する未入力項目はありません。'));return;}
  const frag=document.createDocumentFragment();
- for(const row of list){
+ for(const [group,items,groupFields] of [['ペア共通項目',pairs,pairFields],['探索者プロフィール',list,fields]]){
+ if(!items.length)continue;
+ if(key==='all')frag.append(el('h3','audit-group',group+'（'+items.length+(groupFields===pairFields?'ペア':'人')+'）'));
+ for(const row of items){
   const item=el('div','audit-row'),info=el('div');info.append(el('div','audit-name',row.name),el('div','audit-scenario',row.scenario));
   const edit=el('a','audit-edit','編集 ↗');edit.href=entryLink(row);edit.setAttribute('aria-label',row.name+' のペア編集画面へ');edit.addEventListener('click',()=>dialog.close());
-  const tags=el('div','audit-tags');for(const [k,label] of fields)if(row.gaps.includes(k))tags.append(el('span','audit-tag'+(key===k?' is-selected':''),label));
+  const tags=el('div','audit-tags');for(const [k,label] of groupFields)if(row.gaps.includes(k))tags.append(el('span','audit-tag'+(key===k?' is-selected':''),label));
   item.append(info,edit,tags);frag.append(item);
+ }
  }
  results.append(frag);
 }
 async function load(){
  const token=++request;status='loading';setOptions();render();refresh.disabled=true;
- try{const response=await fetch('../content/stories.json',{cache:'no-store'});if(!response.ok)throw Error('fetch failed');const data=await response.json();if(token!==request)return;rows=rowsFrom(data);status='ready';}
- catch(e){if(token!==request)return;rows=[];status='error';console.warn('Profile audit:',e);}
+ try{const response=await fetch('../content/stories.json',{cache:'no-store'});if(!response.ok)throw Error('fetch failed');const data=await response.json();if(token!==request)return;rows=rowsFrom(data);pairRows=pairRowsFrom(data);status='ready';}
+ catch(e){if(token!==request)return;rows=[];pairRows=[];status='error';console.warn('Profile audit:',e);}
  finally{if(token===request){refresh.disabled=false;setOptions();render();}}
 }
 const media=matchMedia('(prefers-color-scheme: dark)');
