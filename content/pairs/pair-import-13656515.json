@@ -10,7 +10,7 @@
       "color": "#E03D6A",
       "height": "149",
       "name": "光野　那由多",
-      "partnerAddress": "律月",
+      "partnerAddress": "律、ルアン",
       "reading": "こうの なゆた",
       "label": "HO1",
       "id": "char-import-13656515-1",
@@ -26,7 +26,11 @@
         "EDU": 17
       },
       "age": "25",
-      "csUrl": "https://iachara.com/view/13656515"
+      "csUrl": "https://iachara.com/view/13656515",
+      "colorName": "ラズベリーロゼ",
+      "likes": "子供、食事",
+      "dislikes": "人道に反すること",
+      "family": "なし"
     },
     {
       "gender": "男",
