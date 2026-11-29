@@ -59,5 +59,8 @@
     }
   ],
   "stills": [],
-  "records": []
+  "records": [],
+  "relationship": {
+    "type": "友達"
+  }
 }

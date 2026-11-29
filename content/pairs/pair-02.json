@@ -238,5 +238,8 @@
       "end": "END　A"
     }
   ],
-  "pair": "七海×柚木"
+  "pair": "七海×柚木",
+  "relationship": {
+    "type": "恋人"
+  }
 }
