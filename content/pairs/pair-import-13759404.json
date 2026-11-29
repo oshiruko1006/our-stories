@@ -29,7 +29,8 @@
         "INT": 16,
         "EDU": 14
       },
-      "colorName": "サイプレスグリーン"
+      "colorName": "サイプレスグリーン",
+      "partnerAddress": "狛ちゃん"
     },
     {
       "id": "char-import-13759404-2",
@@ -55,7 +56,8 @@
         "INT": 11,
         "EDU": 15
       },
-      "colorName": "向日葵色"
+      "colorName": "向日葵色",
+      "partnerAddress": "蛇目さん、センパイ"
     }
   ],
   "stills": [],

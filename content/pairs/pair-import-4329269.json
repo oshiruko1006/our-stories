@@ -28,7 +28,8 @@
         "INT": 15,
         "EDU": 10
       },
-      "colorName": "花色"
+      "colorName": "花色",
+      "partnerAddress": "燻さん"
     },
     {
       "id": "char-import-4329269-2",
@@ -57,7 +58,8 @@
         "INT": 15,
         "EDU": 18
       },
-      "colorName": "江戸紫"
+      "colorName": "江戸紫",
+      "partnerAddress": "君、柊奈"
     }
   ],
   "stills": [],

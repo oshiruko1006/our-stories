@@ -30,7 +30,8 @@
         "INT": 16,
         "EDU": 14
       },
-      "colorName": "ピーコックグリーン"
+      "colorName": "ピーコックグリーン",
+      "partnerAddress": "小日向"
     },
     {
       "id": "char-import-5384937-2",
@@ -59,7 +60,8 @@
         "INT": 15,
         "EDU": 15
       },
-      "colorName": "ウイスタリア"
+      "colorName": "ウイスタリア",
+      "partnerAddress": "夏生くん"
     }
   ],
   "stills": [],
