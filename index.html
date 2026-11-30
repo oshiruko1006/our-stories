@@ -237,24 +237,23 @@ html[data-theme="dark"] .radar-poly,html[data-theme="dark"] .radar-point{stroke:
 @media(prefers-reduced-motion:reduce){.library-cover,.library-disc{transition:none}}
 
 
-/* Retro record-shop jewel case: matte ivory CD and typographic cover. */
-.library-art{aspect-ratio:1.045;overflow:hidden;border-radius:4px;background:linear-gradient(135deg,var(--album-a),var(--album-b));border:1px solid color-mix(in srgb,var(--album-b) 70%,#302b27);box-shadow:2px 4px 0 #0002,0 4px 10px #0002;container-type:inline-size}
-.library-disc{z-index:0;right:18%;top:55%;width:56%;transform:translateY(-50%);opacity:1;box-shadow:0 0 0 1px #b5aa9666,1px 3px 5px #0003;background:radial-gradient(circle at center,#74695c 0 4%,#f7f1e5 4.5% 7%,#bfb5a4 7.5% 8.5%,#eee6d7 9% 13%,transparent 13.5%),radial-gradient(circle at center,transparent 0 29%,#d6cdbd 29.5% 30%,transparent 30.5% 44%,#d6cdbd 44.5% 45%,transparent 45.5%),linear-gradient(140deg,#fffaf0,#f1e9da 75%,#e9dfcf);border:1px solid #fffaf2}
-.library-cover{inset:0;width:100%;border-radius:0;box-shadow:inset 0 0 0 1px #ffffff55;padding:7% 7% 6% 14%;background:none;justify-content:flex-start;align-items:center;gap:0;color:var(--album-ink)}
+
+/* Minimal jewel case: full-size matte ivory disc with printed typography. */
+.library-art{aspect-ratio:1.045;overflow:hidden;border-radius:4px;background:linear-gradient(135deg,var(--album-a),var(--album-b));border:1px solid color-mix(in srgb,var(--album-b) 70%,#302b27);box-shadow:1px 3px 0 #0002,0 4px 9px #0002;container-type:inline-size}
+.library-disc{z-index:0;right:4%;top:50%;width:83%;transform:translateY(-50%);opacity:1;box-shadow:1px 2px 5px #0003;background:radial-gradient(circle at center,#8c8073 0 3.4%,transparent 3.8%),linear-gradient(140deg,#fffaf0,#f1e9da);border:0;overflow:hidden;color:#51483f}
+.library-cover{inset:0;width:100%;border-radius:0;box-shadow:inset 0 0 0 1px #ffffff55;padding:0;background:none;pointer-events:none}
 .library-cover:before{background:linear-gradient(90deg,#ffffff55 0 1.2%,#332b332b 1.2% 8%,#fff5 8% 8.7%,transparent 9%);z-index:2}
-.library-cover:after{inset:3% 3% 3% 10%;border:1px solid color-mix(in srgb,var(--album-ink) 40%,transparent);z-index:2;border-radius:1px}
-.library-cover-brand,.library-cover-caption{font-family:Georgia,'Yu Mincho','Hiragino Mincho ProN','Noto Serif JP',serif;letter-spacing:.08em;line-height:1.28;overflow-wrap:anywhere;white-space:normal;text-shadow:none;background:none;color:inherit;box-shadow:none;text-align:center}
-.library-cover-brand{align-self:stretch;padding:0 1%;font-size:12px;font-size:clamp(8px,8.3cqw,18px);font-weight:600;margin-top:2.3%}
-.library-cover-caption{align-self:stretch;padding:3% 0 0;border-top:1px solid color-mix(in srgb,var(--album-ink) 38%,transparent);font-size:9px;font-size:clamp(6px,5.5cqw,12px);margin-top:auto}
-.library-cover-brand.is-medium{font-size:clamp(7px,6.1cqw,14px);letter-spacing:.03em}.library-cover-brand.is-long{font-size:clamp(6px,5.1cqw,12px);letter-spacing:.02em}
+.library-cover:after{inset:3% 3% 3% 10%;border:1px solid #fff5;z-index:2;border-radius:1px}
+.library-cover-brand,.library-cover-caption{position:absolute;left:50%;transform:translateX(-50%);width:75%;font-family:Georgia,'Yu Mincho','Hiragino Mincho ProN','Noto Serif JP',serif;letter-spacing:.04em;line-height:1.35;overflow-wrap:anywhere;white-space:normal;text-shadow:none;background:none;color:inherit;box-shadow:none;text-align:center}
+.library-cover-brand{top:32%;transform:translate(-50%,-50%);padding:0;font-size:12px;font-size:clamp(8px,8cqw,17px);font-weight:500;margin:0}
+.library-cover-caption{bottom:19%;padding:0;border:0;font-size:9px;font-size:clamp(6px,5.5cqw,12px);margin:0}
+.library-cover-brand.is-medium{font-size:clamp(7px,6.2cqw,13px);letter-spacing:.02em}.library-cover-brand.is-long{font-size:clamp(6px,5.2cqw,11px);letter-spacing:.01em}
 .library-cover-caption.is-medium{font-size:clamp(6px,5.1cqw,11px)}.library-cover-caption.is-long{font-size:clamp(5px,4.6cqw,10px)}
-.library-cover-sub{align-self:center;color:inherit;font:clamp(5px,4cqw,9px) Georgia,serif;letter-spacing:.19em;margin:0;padding:0;text-shadow:none}
-.library-cover-spark{position:absolute;z-index:1;pointer-events:none;color:var(--album-ink);opacity:.8;line-height:1;text-shadow:none;font-family:Georgia,serif;font-size:clamp(8px,8cqw,17px)}
-.library-cover-spark.one{right:9%;top:36%;transform:rotate(12deg)}.library-cover-spark.two{left:16%;bottom:30%;font-size:clamp(6px,6cqw,13px)}.library-cover-spark.three{right:13%;bottom:22%;font-size:clamp(5px,4cqw,9px)}
-.library-album:hover .library-disc,.library-album:focus-visible .library-disc{transform:translateY(-50%) rotate(12deg)}
+.library-cover-sub{position:absolute;top:14%;left:50%;transform:translateX(-50%);white-space:nowrap;color:#88796a;font:clamp(5px,3.9cqw,9px) Georgia,serif;letter-spacing:.15em;margin:0;padding:0;text-shadow:none}
+.library-album:hover .library-disc,.library-album:focus-visible .library-disc{transform:translateY(-50%)}
 .library-album:hover .library-cover,.library-album:focus-visible .library-cover{transform:none}
 .library-detail-head .library-cover-brand{font-size:clamp(7px,8cqw,15px)}.library-detail-head .library-cover-caption{font-size:clamp(6px,5.5cqw,11px)}
-.library-detail-head .library-cover-brand.is-medium{font-size:clamp(6px,6.1cqw,12px)}.library-detail-head .library-cover-brand.is-long{font-size:clamp(6px,5.1cqw,10px)}
+.library-detail-head .library-cover-brand.is-medium{font-size:clamp(6px,6.2cqw,12px)}.library-detail-head .library-cover-brand.is-long{font-size:clamp(6px,5.2cqw,10px)}
 .library-detail-head .library-cover-caption.is-medium{font-size:clamp(5px,5.1cqw,10px)}.library-detail-head .library-cover-caption.is-long{font-size:clamp(5px,4.6cqw,9px)}
 .library-group .library-note-icon{display:inline-block;margin-right:.48em;color:var(--muted);font-weight:400}
 @media(max-width:600px){.library-detail-head{grid-template-columns:115px minmax(0,1fr);gap:16px}}
@@ -568,12 +567,9 @@ function libraryColors(story,person){
 function libraryCover(story,person){
  const [a,b]=libraryColors(story,person);
  const title=String((person?person.name:story.scenario)||'—');
- const names=person?String(story.scenario||'—'):(story.people||[]).filter(Boolean).map(p=>String(p.name||'—')).join(' ＆ ');
- const size=t=>Array.from(t).length>24?' is-long':Array.from(t).length>14?' is-medium':'';
- const rgb=hex=>[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16));
- const c1=rgb(a),c2=rgb(person?a:b),luma=c1.reduce((sum,v,i)=>sum+((v+c2[i])/2)*[.2126,.7152,.0722][i],0);
- const ink=luma>142?'#322b28':'#fff8e9';
- return '<span class="library-art" aria-hidden="true" style="--album-a:'+a+';--album-b:'+b+';--album-ink:'+ink+'"><span class="library-disc"></span><span class="library-cover"><span class="library-cover-spark one">✦</span><span class="library-cover-spark two">✧</span><span class="library-cover-spark three">✦</span><span class="library-cover-sub">IMAGE SONGS</span><span class="library-cover-brand'+size(title)+'">'+esc(title)+'</span><span class="library-cover-caption'+size(names)+'">'+esc(names)+'</span></span></span>';
+ const names=person?String(story.scenario||'—'):(story.people||[]).filter(Boolean).map(p=>String(p.name||'—').replace(/\s+/g,' ')).join(' ＆ ');
+ const size=t=>Array.from(t).length>20?' is-long':Array.from(t).length>10?' is-medium':'';
+ return '<span class="library-art" aria-hidden="true" style="--album-a:'+a+';--album-b:'+b+'"><span class="library-disc"><span class="library-cover-sub">IMAGE SONGS</span><span class="library-cover-brand'+size(title)+'">'+esc(title)+'</span><span class="library-cover-caption'+size(names)+'">'+esc(names)+'</span></span><span class="library-cover"></span></span>';
 }
 function libraryResults(){
  if(birthdayDataStatus==='loading')return '<p class="compare-empty">読み込み中…</p>';
