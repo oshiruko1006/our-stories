@@ -35,7 +35,19 @@
       },
       "age": "28歳",
       "csUrl": "https://iachara.com/view/6142970",
-      "partnerAddress": "村瀬、お前"
+      "partnerAddress": "村瀬、お前",
+      "songs": [
+        {
+          "title": "愛して愛して愛して",
+          "artist": "きくお feat. 初音ミク",
+          "url": "https://youtu.be/NTrm_idbhUk"
+        },
+        {
+          "title": "ヲズワルド",
+          "artist": "煮ル果実 feat. flower",
+          "url": "https://youtu.be/mVjyVppveGY"
+        }
+      ]
     },
     {
       "gender": "男",
@@ -118,5 +130,12 @@
   ],
   "relationship": {
     "type": "天才と秀才"
-  }
+  },
+  "songs": [
+    {
+      "title": "人間らしい",
+      "artist": "ユリイ・カノン feat. GUMI",
+      "url": "https://youtu.be/0qY9rsBAKPk"
+    }
+  ]
 }
