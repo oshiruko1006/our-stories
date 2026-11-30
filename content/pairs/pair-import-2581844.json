@@ -31,7 +31,19 @@
       },
       "age": "21",
       "csUrl": "https://iachara.com/view/2581844",
-      "partnerAddress": "依和"
+      "partnerAddress": "依和",
+      "songs": [
+        {
+          "title": "Alice",
+          "artist": "古川本舗 feat. 初音ミク",
+          "url": "https://youtu.be/q0FWnn67LMs"
+        },
+        {
+          "title": "海の幽霊",
+          "artist": "米津玄師",
+          "url": "https://youtu.be/1s84rIhPuhk"
+        }
+      ]
     },
     {
       "gender": "男",
@@ -78,6 +90,11 @@
       "title": "ラストリゾート",
       "artist": "Ayase feat. 初音ミク",
       "url": "https://youtu.be/eZ0E3Rkv0NA"
+    },
+    {
+      "title": "オレンジ",
+      "artist": "トーマ feat. 初音ミク",
+      "url": "https://youtu.be/fxtUexEKOF8"
     }
   ],
   "stills": [],
