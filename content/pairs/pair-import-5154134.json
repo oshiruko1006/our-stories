@@ -4,26 +4,49 @@
   "yomi": "せぶんすたーずあんどぴーす",
   "people": [
     {
-      "id": "char-import-5154134-1",
-      "label": "HO SEVEN STARS",
+      "gender": "男",
+      "eyes": "金",
+      "hair": "黒",
+      "color": "#801F1F",
+      "height": "179",
       "name": "辻　朔之介",
+      "partnerAddress": "ダーリン、匡也、きょーちゃん、きょうやくん",
+      "reading": "つじ さくのすけ",
+      "colorName": "ディープクリムゾン",
+      "dislikes": "苦いもの（コーヒーとかは平気）",
+      "label": "HO SEVEN STARS",
+      "weight": "76",
+      "id": "char-import-5154134-1",
+      "likes": "煙草、辛いもの、ラーメン",
+      "birthday": "3月13日",
+      "stats": {
+        "STR": 15,
+        "CON": 12,
+        "POW": 15,
+        "DEX": 12,
+        "APP": 13,
+        "SIZ": 14,
+        "INT": 16,
+        "EDU": 16
+      },
+      "age": "27",
       "csUrl": "https://iachara.com/view/5154134"
     },
     {
-      "id": "char-import-5154134-2",
-      "label": "HO PEACE",
-      "name": "三篠　匡也",
-      "csUrl": "https://iachara.com/view/5160674",
-      "reading": "みすず　きょうや",
-      "age": "22",
-      "height": "177",
-      "weight": "61",
-      "hair": "プラチナ",
-      "eyes": "エレクトリックブルー",
-      "birthday": "4月27日",
-      "likes": "女の子、甘めのカクテル、煙草",
-      "dislikes": "男、焼酎",
       "gender": "男",
+      "eyes": "エレクトリックブルー",
+      "hair": "プラチナ",
+      "color": "#7DF9FF",
+      "height": "177",
+      "name": "三篠　匡也",
+      "reading": "みすず　きょうや",
+      "colorName": "エレクトリックブルー",
+      "dislikes": "男、焼酎",
+      "label": "HO PEACE",
+      "weight": "61",
+      "id": "char-import-5154134-2",
+      "likes": "女の子、甘めのカクテル、煙草",
+      "birthday": "4月27日",
       "stats": {
         "STR": 9,
         "CON": 10,
@@ -34,9 +57,14 @@
         "INT": 18,
         "EDU": 13
       },
-      "color": "#7DF9FF"
+      "age": "22",
+      "csUrl": "https://iachara.com/view/5160674",
+      "partnerAddress": "サク"
     }
   ],
+  "relationship": {
+    "type": "旅の同行者"
+  },
   "stills": [],
   "records": []
 }

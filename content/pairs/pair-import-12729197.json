@@ -4,16 +4,67 @@
   "yomi": "ときのろうごく",
   "people": [
     {
-      "id": "char-import-12729197-1",
-      "label": "KPC",
+      "gender": "男",
+      "eyes": "コバルトブルー",
+      "hair": "ミッドナイトブルー",
+      "color": "#001D42",
+      "family": "なし",
+      "height": "182",
       "name": "香月　鏡夜",
-      "csUrl": "https://iachara.com/view/12729197"
+      "reading": "こうづき　きょうや",
+      "dislikes": "人混みに入ること、ピーマン、暗い場所",
+      "crop": "{\"x\":1.11,\"y\":-3.89,\"z\":0.83}",
+      "label": "KPC",
+      "weight": "65",
+      "id": "char-import-12729197-1",
+      "image": "/images/鏡夜.png",
+      "likes": "漬物、散歩、人混みを眺めること",
+      "birthday": "10月29日",
+      "job": "神職",
+      "stats": {
+        "STR": 10,
+        "CON": 12,
+        "POW": 16,
+        "DEX": 9,
+        "APP": 16,
+        "SIZ": 14,
+        "INT": 14,
+        "EDU": 13
+      },
+      "age": "23",
+      "csUrl": "https://iachara.com/view/12729197",
+      "colorName": "ミッドナイトブルー",
+      "partnerAddress": "湊汰"
     },
     {
-      "id": "char-import-12729197-2",
-      "label": "PC",
+      "gender": "男",
+      "color": "#BADCAD",
+      "family": "なし",
+      "height": "171",
       "name": "草薙　湊汰",
-      "csUrl": "https://iachara.com/view/3693558"
+      "reading": "くさなぎ　そうた",
+      "dislikes": "海、一人でいること",
+      "crop": "{\"x\":1.11,\"y\":-5.83,\"z\":0.77}",
+      "label": "PC",
+      "id": "char-import-12729197-2",
+      "image": "/images/湊汰.png",
+      "likes": "水槽(ペンギンとか小さい魚とか)",
+      "job": "大学生",
+      "stats": {
+        "STR": 13,
+        "CON": 16,
+        "POW": 14,
+        "DEX": 14,
+        "APP": 13,
+        "SIZ": 12,
+        "INT": 17,
+        "EDU": 15
+      },
+      "age": "21",
+      "csUrl": "https://iachara.com/view/3693558",
+      "colorName": "薄萌葱",
+      "birthday": "11月15日",
+      "partnerAddress": "鏡夜さん"
     }
   ],
   "stills": [],
@@ -26,5 +77,8 @@
       "scenario": "刻の牢獄",
       "date": ""
     }
-  ]
+  ],
+  "relationship": {
+    "type": "友達"
+  }
 }

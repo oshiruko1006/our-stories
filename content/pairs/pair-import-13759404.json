@@ -8,7 +8,6 @@
       "label": "HO1",
       "name": "蛇目",
       "csUrl": "https://iachara.com/view/13759404",
-      "color": "#264939",
       "reading": "じゃのめ",
       "job": "公務員",
       "age": "28",
@@ -19,6 +18,7 @@
       "eyes": "金",
       "likes": "子供、甘いもの",
       "dislikes": "暴力",
+      "color": "#264939",
       "stats": {
         "STR": 14,
         "CON": 12,
@@ -28,15 +28,41 @@
         "SIZ": 15,
         "INT": 16,
         "EDU": 14
-      }
+      },
+      "colorName": "サイプレスグリーン",
+      "partnerAddress": "狛ちゃん"
     },
     {
       "id": "char-import-13759404-2",
       "label": "HO2",
       "name": "狛",
-      "csUrl": "https://iachara.com/view/13758630"
+      "csUrl": "https://iachara.com/view/13758630",
+      "reading": "こま",
+      "job": "都市伝説課職員",
+      "age": "23",
+      "gender": "男",
+      "height": "165",
+      "birthday": "3月13日",
+      "likes": "栗しぐれ、かりんとう、ぶり大根",
+      "dislikes": "海外のスパイス系の料理",
+      "color": "#FCC800",
+      "stats": {
+        "STR": 16,
+        "CON": 16,
+        "POW": 20,
+        "DEX": 14,
+        "APP": 12,
+        "SIZ": 11,
+        "INT": 11,
+        "EDU": 15
+      },
+      "colorName": "向日葵色",
+      "partnerAddress": "蛇目さん、センパイ"
     }
   ],
   "stills": [],
-  "records": []
+  "records": [],
+  "relationship": {
+    "type": "先輩後輩、バディ"
+  }
 }

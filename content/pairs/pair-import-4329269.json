@@ -7,7 +7,29 @@
       "id": "char-import-4329269-1",
       "label": "HO1",
       "name": "葵　柊奈",
-      "csUrl": "https://iachara.com/view/4329269"
+      "csUrl": "https://iachara.com/view/4329269",
+      "reading": "あおい ひな",
+      "job": "退魔師",
+      "age": "16",
+      "gender": "女",
+      "height": "161",
+      "hair": "黒",
+      "eyes": "青",
+      "birthday": "3月1日",
+      "likes": "きな粉餅",
+      "color": "#4D5AAF",
+      "stats": {
+        "STR": 14,
+        "CON": 10,
+        "POW": 16,
+        "DEX": 14,
+        "APP": 14,
+        "SIZ": 13,
+        "INT": 15,
+        "EDU": 10
+      },
+      "colorName": "花色",
+      "partnerAddress": "燻さん"
     },
     {
       "id": "char-import-4329269-2",
@@ -17,6 +39,7 @@
       "reading": "しえん くゆり",
       "job": "退魔師",
       "age": "27",
+      "gender": "男",
       "height": "186",
       "weight": "72",
       "hair": "白に近い灰色",
@@ -24,7 +47,7 @@
       "birthday": "2月4日",
       "likes": "特になし",
       "dislikes": "特になし",
-      "gender": "男",
+      "color": "#745399",
       "stats": {
         "STR": 17,
         "CON": 8,
@@ -35,7 +58,8 @@
         "INT": 15,
         "EDU": 18
       },
-      "color": "#745399"
+      "colorName": "江戸紫",
+      "partnerAddress": "君、柊奈"
     }
   ],
   "stills": [],
@@ -48,5 +72,8 @@
       "scenario": "花に嵐、さよならだけが人生だ",
       "date": ""
     }
-  ]
+  ],
+  "relationship": {
+    "type": "バディ、師匠と弟子"
+  }
 }
