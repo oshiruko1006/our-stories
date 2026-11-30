@@ -27,7 +27,19 @@
         "INT": 15,
         "EDU": 7
       },
-      "csUrl": "https://iachara.com/view/3118657"
+      "csUrl": "https://iachara.com/view/3118657",
+      "songs": [
+        {
+          "title": "逆夢",
+          "artist": "King Gnu",
+          "url": "https://youtu.be/M6gcoDN9jBc"
+        },
+        {
+          "title": "優しい彗星",
+          "artist": "YOASOBI",
+          "url": "https://youtu.be/VyvhvlYvRnc"
+        }
+      ]
     },
     {
       "id": "char-import-3118657-2",
