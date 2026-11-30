@@ -34,7 +34,14 @@
       "age": "23",
       "csUrl": "https://iachara.com/view/12729197",
       "colorName": "ミッドナイトブルー",
-      "partnerAddress": "湊汰"
+      "partnerAddress": "湊汰",
+      "songs": [
+        {
+          "title": "地球儀",
+          "artist": "米津玄師",
+          "url": "https://youtu.be/VUsURj_OYdA"
+        }
+      ]
     },
     {
       "gender": "男",
