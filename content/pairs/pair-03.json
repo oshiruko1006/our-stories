@@ -9,7 +9,7 @@
       "gender": "男",
       "eyes": "黒",
       "hair": "高麗納戸",
-      "color": "#2B4D51",
+      "color": "#2C4F54",
       "family": "父、母",
       "height": "183cm",
       "name": "五十鈴　澪",
@@ -47,7 +47,8 @@
           "artist": "煮ル果実 feat. flower",
           "url": "https://youtu.be/mVjyVppveGY"
         }
-      ]
+      ],
+      "colorName": "高麗納戸"
     },
     {
       "gender": "男",
