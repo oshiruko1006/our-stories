@@ -163,7 +163,7 @@ html[data-theme="dark"] .birthday-list-scenario,html[data-theme="dark"] .birthda
 .pair-relationship .section-title{margin-bottom:15px}.relationship-panel{border:1px solid var(--line);border-radius:9px;background:var(--paper);padding:20px 24px}
 .relationship-people{display:grid;grid-template-columns:minmax(0,1fr) 25px minmax(0,1fr);align-items:center;gap:12px;text-align:center;margin-bottom:16px}
 .relationship-person{min-width:0;display:flex;align-items:center;justify-content:center;gap:7px;font-size:17px;overflow-wrap:anywhere}.relationship-person:before{content:'';flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:var(--relation-accent)}.relationship-person:hover{text-decoration:underline;text-underline-offset:4px}.relationship-cross{font:18px Georgia,serif;color:var(--muted)}
-.relationship-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;margin:0;border-top:1px solid var(--line)}
+.relationship-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:22px;margin:0;border-top:1px solid var(--line)}
 .relationship-fact{min-width:0;padding:12px 0;border-bottom:1px solid var(--line)}.relationship-fact.is-wide{grid-column:1/-1}.relationship-fact dt{font:11px 'Yu Mincho','Hiragino Mincho ProN','Noto Serif JP',serif;letter-spacing:.06em;color:var(--muted);margin:0 0 5px}.relationship-fact dd{font-size:14px;line-height:1.65;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.relationship-fact dd.is-missing{color:var(--muted)}
 .relationship-fact .relationship-number{font:23px Georgia,serif;letter-spacing:.02em}.relationship-number small{font-size:11px;margin-left:4px;color:var(--muted)}
 .relationship-call{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 20px}.relationship-call-item{min-width:0}.relationship-call-item small{display:block;color:var(--muted);font-size:10px;margin-bottom:3px;overflow-wrap:anywhere}
@@ -319,9 +319,9 @@ function relationshipColor(value){
 }
 function relationshipNumber(value,kind){
  const str=String(value??'').normalize('NFKC').trim();
- const m=(kind==='height'?/^(\d+(?:\.\d+)?)\s*(?:cm)?$/i:/^(\d+(?:\.\d+)?)\s*(?:歳|才|years?)?$/i).exec(str);
+ const m=(kind==='height'?/^(\d+(?:\.\d+)?)\s*(?:cm)?$/i:kind==='weight'?/^(\d+(?:\.\d+)?)\s*(?:kg)?$/i:/^(\d+(?:\.\d+)?)\s*(?:歳|才|years?)?$/i).exec(str);
  if(!m)return null;
- const n=Number(m[1]);return Number.isFinite(n)&&(kind==='height'?n>0:n>=0)?n:null;
+ const n=Number(m[1]);return Number.isFinite(n)&&((kind==='height'||kind==='weight')?n>0:n>=0)?n:null;
 }
 function relationshipDifference(a,b,kind){
  const x=relationshipNumber(a,kind),y=relationshipNumber(b,kind);
@@ -335,11 +335,11 @@ function relationshipMarkup(story){
  const present=v=>String(v??'').trim()!=='';
  const value=v=>present(v)?esc(v):'—';
  const fact=(label,v,wide=false)=>'<div class="relationship-fact'+(wide?' is-wide':'')+'"><dt>'+label+'</dt><dd'+(present(v)?'':' class="is-missing"')+'>'+value(v)+'</dd></div>';
- const number=(label,n,unit)=>'<div class="relationship-fact"><dt>'+label+'</dt><dd class="'+(n===null?'is-missing':'relationship-number')+'">'+(n===null?'—':esc(n)+'<small>'+unit+'</small>')+'</dd></div>';
+ const number=(label,n,unit)=>'<div class="relationship-fact"><dt>'+label+'</dt><dd class="'+(n===null?'is-missing':'relationship-number')+'">'+(n===null?'-':esc(n)+'<small>'+unit+'</small>')+'</dd></div>';
  const person=(p,c)=>'<a class="relationship-person" style="--relation-accent:'+(c||neutral)+'" href="#/profile/'+esc(story.id)+'/'+esc(p.id)+'">'+esc(p.name||'—')+'</a>';
  const colorCaption=(p,c)=>'<div class="relationship-color-caption">'+(present(p.colorName)?'<span class="relationship-color-name">'+esc(p.colorName)+'</span>':'')+'<span class="relationship-color-code">'+esc(c||'—')+'</span></div>';
  const call=p=>'<div class="relationship-call-item"><small>'+esc(p.name||'—')+' から</small><span'+(present(p.partnerAddress)?'':' class="is-missing"')+'>'+value(p.partnerAddress)+'</span></div>';
- return '<section class="pair-relationship" aria-label="ふたりの関係性"><h2 class="section-title">RELATIONSHIP / ふたりの関係性</h2><div class="relationship-panel"><div class="relationship-people">'+person(a,colorA)+'<span class="relationship-cross" aria-hidden="true">×</span>'+person(b,colorB)+'</div><dl class="relationship-facts">'+fact('関係性',rel.type)+fact('記念日',rel.anniversary)+number('身長差',relationshipDifference(a.height,b.height,'height'),'cm')+number('年齢差',relationshipDifference(a.age,b.age,'age'),'歳')+'<div class="relationship-fact is-wide"><dt>お互いの呼び方</dt><dd class="relationship-call">'+call(a)+call(b)+'</dd></div></dl><div class="relationship-colors"><div class="relationship-colors-label">ペアカラー</div><div class="relationship-color-bar" style="--relation-a:'+(colorA||neutral)+';--relation-b:'+(colorB||neutral)+'" aria-label="ペアカラー"></div><div class="relationship-color-codes">'+colorCaption(a,colorA)+colorCaption(b,colorB)+'</div></div>'+pairRadarMarkup(story)+'</div></section>';
+ return '<section class="pair-relationship" aria-label="ふたりの関係性"><h2 class="section-title">RELATIONSHIP / ふたりの関係性</h2><div class="relationship-panel"><div class="relationship-people">'+person(a,colorA)+'<span class="relationship-cross" aria-hidden="true">×</span>'+person(b,colorB)+'</div><dl class="relationship-facts">'+fact('関係性',rel.type,true)+number('年齢差',relationshipDifference(a.age,b.age,'age'),'歳')+number('身長差',relationshipDifference(a.height,b.height,'height'),'cm')+number('体重差',relationshipDifference(a.weight,b.weight,'weight'),'kg')+'<div class="relationship-fact is-wide"><dt>お互いの呼び方</dt><dd class="relationship-call">'+call(a)+call(b)+'</dd></div></dl><div class="relationship-colors"><div class="relationship-colors-label">ペアカラー</div><div class="relationship-color-bar" style="--relation-a:'+(colorA||neutral)+';--relation-b:'+(colorB||neutral)+'" aria-label="ペアカラー"></div><div class="relationship-color-codes">'+colorCaption(a,colorA)+colorCaption(b,colorB)+'</div></div>'+pairRadarMarkup(story)+'</div></section>';
 }
 
 

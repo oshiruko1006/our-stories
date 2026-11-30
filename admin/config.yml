@@ -279,11 +279,11 @@ collections:
       name: type
       widget: string
       required: false
-    - label: 記念日
+    # Retain existing anniversary data without displaying an input.
+    - label: 記念日（旧データ保持用）
       name: anniversary
-      widget: string
+      widget: hidden
       required: false
-      hint: '例：3月2日、2026年3月2日（任意）'
   - label: 二人のイメージソング
     name: songs
     widget: list
