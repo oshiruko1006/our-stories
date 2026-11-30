@@ -62,5 +62,27 @@
     "type": "片割れ"
   },
   "stills": [],
-  "records": []
+  "records": [],
+  "songs": [
+    {
+      "title": "片っぽ",
+      "artist": "eill",
+      "url": "https://youtu.be/If_YLLnYYM4"
+    },
+    {
+      "title": "桜流し",
+      "artist": "宇多田ヒカル",
+      "url": "https://youtu.be/5GUHzOvKG8g"
+    },
+    {
+      "title": "オレンジ",
+      "artist": "トーマ feat. 初音ミク",
+      "url": "https://youtu.be/fxtUexEKOF8"
+    },
+    {
+      "title": "裸の勇者",
+      "artist": "Vaundy",
+      "url": "https://youtu.be/FT0GKCuSaW0"
+    }
+  ]
 }
