@@ -7,12 +7,12 @@
       "gender": "男",
       "hair": "黒",
       "color": "#70459B",
-      "height": "169",
+      "height": "167",
       "name": "高坂　政史",
       "reading": "こうさか まさちか",
       "colorName": "ロイヤルパープル",
       "label": "KPC",
-      "weight": "59",
+      "weight": "56",
       "id": "char-import-5400538-1",
       "birthday": "7月24日",
       "job": "学生",
@@ -22,13 +22,16 @@
         "POW": 18,
         "DEX": 14,
         "APP": 17,
-        "SIZ": 13,
+        "SIZ": 11,
         "INT": 15,
         "EDU": 12
       },
       "age": "18",
       "csUrl": "https://iachara.com/view/5400538",
-      "partnerAddress": "先生、清貴さん"
+      "partnerAddress": "先生、清貴さん",
+      "eyes": "ロイヤルパープル",
+      "likes": "歌うこと",
+      "dislikes": "命令されること"
     },
     {
       "gender": "男",
