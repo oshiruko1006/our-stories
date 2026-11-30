@@ -30,7 +30,14 @@
         "EDU": 14
       },
       "colorName": "サイプレスグリーン",
-      "partnerAddress": "狛ちゃん"
+      "partnerAddress": "狛ちゃん",
+      "songs": [
+        {
+          "title": "君の神様になりたい。",
+          "artist": "カンザキイオリ feat. 初音ミク",
+          "url": "https://youtu.be/X5kQR92kYn0"
+        }
+      ]
     },
     {
       "id": "char-import-13759404-2",
@@ -57,12 +64,31 @@
         "EDU": 15
       },
       "colorName": "向日葵色",
-      "partnerAddress": "蛇目さん、センパイ"
+      "partnerAddress": "蛇目さん、センパイ",
+      "songs": [
+        {
+          "title": "ひたむき",
+          "artist": "SUPER BEAVER",
+          "url": "https://youtu.be/rOheZgDIPUs"
+        }
+      ]
     }
   ],
   "stills": [],
   "records": [],
   "relationship": {
     "type": "先輩後輩、バディ"
-  }
+  },
+  "songs": [
+    {
+      "title": "名前を呼ぶよ",
+      "artist": "SUPER BEAVER",
+      "url": "https://youtu.be/gTePfOIDLao"
+    },
+    {
+      "title": "ぼくらの",
+      "artist": "Eve",
+      "url": "https://youtu.be/exOi_zsOHwM"
+    }
+  ]
 }
