@@ -41,7 +41,7 @@
       "gender": "男",
       "eyes": "黒",
       "hair": "茶",
-      "color": "#AE5765",
+      "color": "#A25768",
       "family": "父、母",
       "height": "175cm",
       "name": "村瀬　肇",
@@ -66,7 +66,8 @@
       },
       "age": "28歳",
       "csUrl": "https://iachara.com/view/5911318",
-      "partnerAddress": "お前、あんた"
+      "partnerAddress": "お前、あんた",
+      "colorName": "浅蘇芳"
     }
   ],
   "stills": [
