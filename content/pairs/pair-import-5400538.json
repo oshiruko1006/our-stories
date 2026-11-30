@@ -31,7 +31,19 @@
       "partnerAddress": "先生、清貴さん",
       "eyes": "ロイヤルパープル",
       "likes": "歌うこと",
-      "dislikes": "命令されること"
+      "dislikes": "命令されること",
+      "songs": [
+        {
+          "title": "デーモンロード",
+          "artist": "Kanaria feat. 初音ミク",
+          "url": "https://youtu.be/L5t_TkogtDM"
+        },
+        {
+          "title": "ラヴィ",
+          "artist": "すりぃ feat. 鏡音レン",
+          "url": "https://youtu.be/mq88yUFdVng"
+        }
+      ]
     },
     {
       "gender": "男",
