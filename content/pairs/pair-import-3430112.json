@@ -80,7 +80,14 @@
         "EDU": 15
       },
       "age": "28",
-      "csUrl": "https://iachara.com/view/3430031"
+      "csUrl": "https://iachara.com/view/3430031",
+      "songs": [
+        {
+          "title": "モニタリング",
+          "artist": "DECO*27 feat. 初音ミク",
+          "url": "https://youtu.be/kbNdx0yqbZE"
+        }
+      ]
     }
   ],
   "relationship": {
