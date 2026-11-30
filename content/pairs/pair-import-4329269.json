@@ -59,7 +59,24 @@
         "EDU": 18
       },
       "colorName": "江戸紫",
-      "partnerAddress": "君、柊奈"
+      "partnerAddress": "君、柊奈",
+      "songs": [
+        {
+          "title": "夜咄ディセイブ",
+          "artist": "じん feat. IA",
+          "url": "https://youtu.be/aPDaFGqMX4I"
+        },
+        {
+          "title": "一途",
+          "artist": "King Gnu",
+          "url": "https://youtu.be/hm1na9R2uYA"
+        },
+        {
+          "title": "アウトサイダー",
+          "artist": "Eve",
+          "url": "https://youtu.be/GMPjNA_fCj4"
+        }
+      ]
     }
   ],
   "stills": [],
@@ -75,5 +92,12 @@
   ],
   "relationship": {
     "type": "バディ、師匠と弟子"
-  }
+  },
+  "songs": [
+    {
+      "title": "鬼ノ宴",
+      "artist": "友成空",
+      "url": "https://youtu.be/NFzyrPK9rtM"
+    }
+  ]
 }
