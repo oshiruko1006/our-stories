@@ -1,0 +1,66 @@
+{
+  "id": "pair-import-3118657",
+  "scenario": "口渇ルルパ",
+  "yomi": "こうかつるるぱ",
+  "description": "君と僕は2人で1つ、わかつことはないだろう――― そうだろ、ルルパ",
+  "people": [
+    {
+      "id": "char-import-3118657-1",
+      "label": "HOフォーク",
+      "name": "珀狼",
+      "reading": "はくろう",
+      "age": "14",
+      "gender": "男",
+      "height": "162",
+      "hair": "黒",
+      "eyes": "オレンジ",
+      "skin": "褐色",
+      "likes": "クッキー（シンプルなやつ）、植物や動物などの自然、小鳥が飛んでいるのを見ること",
+      "partnerAddress": "虎珀",
+      "stats": {
+        "STR": 17,
+        "CON": 18,
+        "POW": 13,
+        "DEX": 8,
+        "APP": 7,
+        "SIZ": 12,
+        "INT": 15,
+        "EDU": 7
+      },
+      "csUrl": "https://iachara.com/view/3118657"
+    },
+    {
+      "id": "char-import-3118657-2",
+      "label": "HOナイフ",
+      "name": "虎珀",
+      "reading": "こはく",
+      "age": "14",
+      "gender": "男",
+      "height": "176",
+      "weight": "62",
+      "hair": "白に黒メッシュ",
+      "eyes": "アイスブルー",
+      "color": "#D99B38",
+      "colorName": "ゴールデンアンバー",
+      "likes": "食事、肉、日向ぼっこ、風呂",
+      "dislikes": "じっとしていること、勉強",
+      "partnerAddress": "珀狼",
+      "stats": {
+        "STR": 13,
+        "CON": 14,
+        "POW": 16,
+        "DEX": 17,
+        "APP": 16,
+        "SIZ": 14,
+        "INT": 12,
+        "EDU": 6
+      },
+      "csUrl": "https://iachara.com/view/5027898"
+    }
+  ],
+  "relationship": {
+    "type": "片割れ"
+  },
+  "stills": [],
+  "records": []
+}
