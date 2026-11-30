@@ -30,7 +30,19 @@
         "EDU": 16
       },
       "age": "27",
-      "csUrl": "https://iachara.com/view/5154134"
+      "csUrl": "https://iachara.com/view/5154134",
+      "songs": [
+        {
+          "title": "ピースサイン",
+          "artist": "米津玄師",
+          "url": "https://youtu.be/9aJVr5tTTWk"
+        },
+        {
+          "title": "君じゃなきゃダメみたい",
+          "artist": "オーイシマサヨシ",
+          "url": "https://youtu.be/zwAOge0cXtc"
+        }
+      ]
     },
     {
       "gender": "男",
@@ -59,12 +71,36 @@
       },
       "age": "22",
       "csUrl": "https://iachara.com/view/5160674",
-      "partnerAddress": "サク"
+      "partnerAddress": "サク",
+      "songs": [
+        {
+          "title": "ワールドイズマイン",
+          "artist": "ryo (supercell) feat. 初音ミク",
+          "url": "https://www.nicovideo.jp/watch/sm3504435"
+        }
+      ]
     }
   ],
   "relationship": {
     "type": "旅の同行者"
   },
   "stills": [],
-  "records": []
+  "records": [],
+  "songs": [
+    {
+      "title": "白昼きみとドロン",
+      "artist": "ポップしなないで",
+      "url": "https://youtu.be/iVKKHNG0CzE"
+    },
+    {
+      "title": "共犯者",
+      "artist": "カラスヤサボウ feat. 鏡音リン",
+      "url": "https://youtu.be/COjBFFGNtT4"
+    },
+    {
+      "title": "ディジーディジー",
+      "artist": "蜂屋ななし feat. flower",
+      "url": "https://youtu.be/5iymwRXrkZA"
+    }
+  ]
 }
