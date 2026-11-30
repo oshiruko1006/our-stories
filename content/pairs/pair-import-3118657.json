@@ -38,6 +38,11 @@
           "title": "優しい彗星",
           "artist": "YOASOBI",
           "url": "https://youtu.be/VyvhvlYvRnc"
+        },
+        {
+          "title": "花の塔",
+          "artist": "さユり",
+          "url": "https://youtu.be/H2r25lVcIHw"
         }
       ]
     },
@@ -67,7 +72,14 @@
         "INT": 12,
         "EDU": 6
       },
-      "csUrl": "https://iachara.com/view/5027898"
+      "csUrl": "https://iachara.com/view/5027898",
+      "songs": [
+        {
+          "title": "ひまわりの約束",
+          "artist": "秦 基博",
+          "url": "https://youtu.be/rKsQ-3N-Bks"
+        }
+      ]
     }
   ],
   "relationship": {
@@ -95,6 +107,16 @@
       "title": "裸の勇者",
       "artist": "Vaundy",
       "url": "https://youtu.be/FT0GKCuSaW0"
+    },
+    {
+      "title": "カトラリー",
+      "artist": "有機酸 feat. 初音ミク",
+      "url": "https://youtu.be/HHhFX9zUV2s"
+    },
+    {
+      "title": "ハナタバ",
+      "artist": "MIMI feat. 可不",
+      "url": "https://youtu.be/7xht3kQO_TM"
     }
   ]
 }
