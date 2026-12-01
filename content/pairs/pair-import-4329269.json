@@ -16,7 +16,7 @@
       "hair": "黒",
       "eyes": "青",
       "birthday": "3月1日",
-      "likes": "きな粉餅",
+      "likes": "きな粉餅、おかき、体を動かすこと",
       "color": "#4D5AAF",
       "stats": {
         "STR": 14,
@@ -29,7 +29,8 @@
         "EDU": 10
       },
       "colorName": "花色",
-      "partnerAddress": "燻さん"
+      "partnerAddress": "燻さん",
+      "family": "父、母、妹（4歳下）"
     },
     {
       "id": "char-import-4329269-2",
