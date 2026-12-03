@@ -15,7 +15,7 @@
       "hair": "黒",
       "eyes": "オレンジ",
       "skin": "褐色",
-      "likes": "クッキー（シンプルなやつ）、植物や動物などの自然、小鳥が飛んでいるのを見ること",
+      "likes": "クッキー（シンプルなやつ）、勉強、日向ぼっこ",
       "partnerAddress": "虎珀",
       "stats": {
         "STR": 17,
@@ -44,7 +44,10 @@
           "artist": "さユり",
           "url": "https://youtu.be/H2r25lVcIHw"
         }
-      ]
+      ],
+      "color": "#F28500",
+      "colorName": "タンジェリン",
+      "dislikes": "特になし"
     },
     {
       "id": "char-import-3118657-2",
