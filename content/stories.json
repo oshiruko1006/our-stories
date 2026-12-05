@@ -1987,7 +1987,12 @@
         }
       ],
       "stills": [],
-      "records": [],
+      "records": [
+        {
+          "scenario": "同窓会",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/CgVkGDNKa"
+        }
+      ],
       "relationship": {
         "type": "友達"
       }
