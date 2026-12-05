@@ -10,6 +10,7 @@
 .records-table th,.records-table td{padding:13px 15px;border-bottom:1px solid #e9e0d5;vertical-align:top}
 .records-table tbody tr:last-child td{border-bottom:0}
 .records-table td:first-child{white-space:nowrap;color:var(--muted)}
+.record-room-link{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin:-3px 0 -3px 3px;vertical-align:middle;color:var(--muted);border-radius:4px;text-decoration:none;transition:color .15s,background .15s}.record-room-link svg{width:14px;height:14px;display:block}.record-room-link:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 8%,transparent)}.record-room-link:focus-visible{outline:2px solid var(--dark);outline-offset:1px}@media(pointer:coarse){.record-room-link{width:28px;height:28px;margin-top:-5px;margin-bottom:-5px}}
 .records-empty{padding:12px 0;color:var(--muted);font-size:13px}
 @media(max-width:600px){.spoiler{padding:17px}.records-table{font-size:12px}}
 /* 五十音の索引と行ごとの区切り */
@@ -272,11 +273,19 @@ let stories=[
 // 外部CSから能力値を自動取得する機能はありません。
 // records: この組み合わせで通過したシナリオを日付・シナリオ名・KPC・PC・エンドの順に登録します。
 // 日付は YYYY-MM-DD 形式。records に行を追加すれば自動で表に反映されます。
+function recordRoomLink(r){
+ const raw=String(r.ccfoliaUrl||'').trim();if(!raw)return '';
+ let url;try{url=new URL(raw)}catch{return ''}
+ if(url.protocol!=='https:'||!['ccfolia.com','www.ccfolia.com'].includes(url.hostname)||url.username||url.password)return '';
+ if(!/^\/rooms\/[^/]+\/?$/.test(url.pathname))return '';
+ const label=(r.scenario?String(r.scenario)+'：':'')+'ココフォリアを開く（別タブ）';
+ return '<a class="record-room-link" href="'+esc(url.href)+'" target="_blank" rel="noopener noreferrer" title="ココフォリアを開く" aria-label="'+esc(label)+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.7 0l4-4a4 4 0 0 0-5.7-5.7l-2.3 2.3"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-4 4a4 4 0 0 0 5.7 5.7l2.3-2.3"/></svg></a>';
+}
 function recordMarkup(story){
  const records=[...(story.records||[])].sort((a,b)=>String(a.date||'').localeCompare(String(b.date||'')));
  if(!records.length)return '<p class="records-empty">通過記録はまだありません。</p>';
  const columns=[['date','日付'],['scenario','シナリオ名'],['kpc','KPC'],['pc','PC'],['end','エンド']];
- return `<div class="records-wrap"><table class="records-table"><thead><tr>${columns.map(([,name])=>`<th scope="col">${name}</th>`).join('')}</tr></thead><tbody>${records.map(r=>`<tr>${columns.map(([key])=>`<td>${esc(key==='date'?String(r[key]||'').replace(/-/g,'/'):r[key]||'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+ return `<div class="records-wrap"><table class="records-table"><thead><tr>${columns.map(([,name])=>`<th scope="col">${name}</th>`).join('')}</tr></thead><tbody>${records.map(r=>`<tr>${columns.map(([key])=>`<td>${esc(key==='date'?String(r[key]||'').replace(/-/g,'/'):r[key]||'—')}${key==='scenario'?recordRoomLink(r):''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 const kanaRows=[['あ','あいうえお'],['か','かきくけこがぎぐげご'],['さ','さしすせそざじずぜぞ'],['た','たちつてとだぢづでど'],['な','なにぬねの'],['は','はひふへほばびぶべぼぱぴぷぺぽ'],['ま','まみむめも'],['や','やゆよ'],['ら','らりるれろ'],['わ','わをん']];
 const collator=new Intl.Collator('ja',{sensitivity:'base',numeric:true});
