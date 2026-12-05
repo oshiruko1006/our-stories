@@ -75,7 +75,12 @@
     }
   ],
   "stills": [],
-  "records": [],
+  "records": [
+    {
+      "scenario": "ようこそ！迷冥市役所都市伝説課へ！",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/L6IFFV4DO"
+    }
+  ],
   "relationship": {
     "type": "先輩後輩、バディ"
   },
