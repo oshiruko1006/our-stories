@@ -200,42 +200,48 @@
       "scenario": "共感覚",
       "kpc": "七海　奏詞",
       "pc": "柚木　想",
-      "end": "END　1"
+      "end": "END　1",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/U6CxprQT7"
     },
     {
       "scenario": "君がいないと息ができない",
       "date": "2026-02-23",
       "kpc": "七海　奏詞",
       "pc": "柚木　想",
-      "end": "END　1"
+      "end": "END　1",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/YIKQJdtx7"
     },
     {
       "scenario": "RISTORANTE MOONWALK",
       "date": "2026-05-06",
       "kpc": "-",
       "pc": "柚木　想",
-      "end": "クリア"
+      "end": "クリア",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/wDXyzUpbN"
     },
     {
       "scenario": "うえからでられない",
       "date": "2026-06-06",
       "kpc": "七海　奏詞",
       "pc": "柚木　想",
-      "end": "うえからでられない"
+      "end": "うえからでられない",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/g33YB6A8L"
     },
     {
       "scenario": "夏に逃げ水",
       "date": "2026-08-29",
       "kpc": "七海　奏詞",
       "pc": "柚木　想",
-      "end": "同じ蓮の花"
+      "end": "同じ蓮の花",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/8ztPq9g2F"
     },
     {
       "scenario": "墓前に陽炎",
       "date": "2026-09-28",
       "kpc": "柚木　想",
       "pc": "七海　奏詞",
-      "end": "END　A"
+      "end": "END　A",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/coROAm4cW"
     }
   ],
   "pair": "七海×柚木",
