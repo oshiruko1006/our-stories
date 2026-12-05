@@ -99,34 +99,39 @@
       "end": "END　3",
       "kpc": "五十鈴　澪",
       "pc": "村瀬　肇",
-      "date": "2026-04-29"
+      "date": "2026-04-29",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/qjsZuAnGl"
     },
     {
       "scenario": "Sugar mineD",
       "date": "2026-04-20",
       "kpc": "五十鈴　澪",
-      "pc": "村瀬　肇"
+      "pc": "村瀬　肇",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/ytvOBfXqZ"
     },
     {
       "scenario": "浴槽に沈める",
       "end": "惨劇",
       "date": "2026-04-08",
       "kpc": "五十鈴　澪",
-      "pc": "村瀬　肇"
+      "pc": "村瀬　肇",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/D4viM28Q2"
     },
     {
       "scenario": "ヤゼル",
       "end": "いらない",
       "kpc": "五十鈴　澪",
       "pc": "村瀬　肇",
-      "date": "2023-09-04"
+      "date": "2023-09-04",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/_K-BP4F-Y"
     },
     {
       "date": "2023-05-28",
       "scenario": "ハイフェッツをなぞる病",
       "kpc": "五十鈴　澪",
       "pc": "村瀬　肇",
-      "end": ""
+      "end": "",
+      "ccfoliaUrl": "https://ccfolia.com/rooms/4yWs1Prwg"
     }
   ],
   "relationship": {
