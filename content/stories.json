@@ -1,22 +1,369 @@
 {
   "stories": [
     {
+      "id": "pair-01",
+      "scenario": "野狗子と薬師",
+      "yomi": "やくしとくすし",
+      "description": "息をし続けるために、明日を迎えるために、世界を壊さないために。\nそのためにあなたは、犬と散歩をする。",
+      "image": "/images/再生した日本と富士山の大絶景.png",
+      "tone": null,
+      "people": [
+        {
+          "gender": "男",
+          "eyes": "金",
+          "hair": "千草",
+          "color": "#3A8FB7",
+          "family": "？？？",
+          "origin": "？",
+          "height": "194",
+          "name": "千草",
+          "reading": "ちぐさ",
+          "colorName": "千草色",
+          "dislikes": "難しい話、研究者",
+          "crop": "{\"x\":5,\"y\":26.67,\"z\":1.65}",
+          "label": "HO1",
+          "weight": "95",
+          "id": "a",
+          "image": "/images/チグサ.png",
+          "quote": "",
+          "likes": "肉",
+          "skin": "褐色",
+          "birthday": "？",
+          "job": "用心棒",
+          "stats": {
+            "STR": 19,
+            "CON": 20,
+            "POW": 14,
+            "DEX": 17,
+            "APP": 6,
+            "SIZ": 16,
+            "INT": 15,
+            "EDU": 13
+          },
+          "age": "？",
+          "csUrl": "https://iachara.com/view/5906934",
+          "partnerAddress": "お前、アンタ、ユズリハ"
+        },
+        {
+          "gender": "男",
+          "hair": "朱",
+          "color": "#FF5722",
+          "family": "妹",
+          "height": "167cm",
+          "name": "楪",
+          "reading": "ユズリハ",
+          "variants": [
+            {
+              "image": "/images/楪_傘無.webp",
+              "title": "傘無し"
+            }
+          ],
+          "colorName": "ディープオレンジ",
+          "dislikes": "",
+          "crop": "{\"x\":-9.72,\"y\":15.56,\"z\":1.13}",
+          "label": "HO2",
+          "weight": "58",
+          "id": "b",
+          "image": "/images/楪_傘有.webp",
+          "quote": "",
+          "likes": "",
+          "birthday": "8月20日",
+          "job": "薬師",
+          "stats": {
+            "STR": 10,
+            "CON": 16,
+            "POW": 16,
+            "DEX": 16,
+            "APP": 13,
+            "SIZ": 11,
+            "INT": 14,
+            "EDU": 17
+          },
+          "age": "30歳",
+          "csUrl": "https://iachara.com/view/5628120",
+          "partnerAddress": "千草"
+        }
+      ],
+      "stills": [],
+      "records": [],
+      "pair": "千草×楪",
+      "relationship": {
+        "type": "旅の相棒"
+      }
+    },
+    {
+      "id": "pair-02",
+      "scenario": "共感覚",
+      "yomi": "きょうかんかく",
+      "description": "「共感なんて、覚えないで」",
+      "image": "/images/共感覚パネル.png",
+      "tone": "blue",
+      "people": [
+        {
+          "gender": "男",
+          "eyes": "空色",
+          "hair": "ハイトーンアッシュ",
+          "color": "#73B8E2",
+          "family": "",
+          "origin": "日本",
+          "height": "179cm",
+          "name": "七海　奏詞",
+          "reading": "ナナミ　ソウジ",
+          "dislikes": "騒音",
+          "label": "KPC",
+          "weight": "73",
+          "id": "c",
+          "image": "/images/七海.png",
+          "quote": "",
+          "likes": "音楽を聴くこと、作詞、コーヒー",
+          "birthday": "1月21日",
+          "job": "営業職",
+          "songs": [
+            {
+              "title": "わたしは禁忌",
+              "artist": "いよわ",
+              "url": "https://youtu.be/fJCjlfy7j14?si=enY4C0EXoKFsmnW2"
+            },
+            {
+              "title": "自堕落",
+              "artist": "こめだわら",
+              "url": "https://youtu.be/zQ58S43lkP0?si=wlremzuLl5vhoret"
+            },
+            {
+              "title": "1000年生きてる",
+              "artist": "いよわ",
+              "url": "https://youtu.be/3em-J9yYPAo?si=HB8SWp8Je6JIoeC5"
+            },
+            {
+              "title": "月に吠える",
+              "artist": "ヨルシカ",
+              "url": "https://youtu.be/wCN9WliV-ew?si=SjJtnMs_q7yrlyRj"
+            },
+            {
+              "title": "セレナーデ",
+              "artist": "なとり",
+              "url": "https://youtu.be/gNg2Qw5R-Q4?si=ikXLbJVVBlh6iuGI"
+            }
+          ],
+          "stats": {
+            "STR": 13,
+            "CON": 14,
+            "POW": 15,
+            "DEX": 15,
+            "APP": 16,
+            "SIZ": 14,
+            "INT": 16,
+            "EDU": 15
+          },
+          "age": "28歳",
+          "csUrl": "https://iachara.com/view/13387783",
+          "colorName": "空色",
+          "partnerAddress": "柚木"
+        },
+        {
+          "gender": "男",
+          "eyes": "若葉色",
+          "hair": "黒",
+          "color": "#A3BE6B",
+          "family": "父、母、姉",
+          "height": "173cm",
+          "name": "柚木　想",
+          "reading": "ユノキ　ソウ",
+          "dislikes": "ラノベ、刺激の強い食べ物(辛いものとか酸っぱいもの)",
+          "label": "PC",
+          "id": "d",
+          "image": "/images/柚木.png",
+          "quote": "",
+          "likes": "ミステリー小説、パン屋のサンドイッチ",
+          "birthday": "8月15日",
+          "job": "編集者",
+          "songs": [
+            {
+              "title": "神堕とし奇譚",
+              "artist": "廉",
+              "url": "https://youtu.be/D5rIyGZGom4?si=dUCY0l6AmoeCejvZ"
+            },
+            {
+              "title": "心拍数#0822",
+              "url": "https://youtu.be/q2PiY-5sTlE?si=Av5PWKaPL9VJ2JVu",
+              "artist": "蝶々P"
+            }
+          ],
+          "stats": {
+            "STR": 12,
+            "CON": 12,
+            "POW": 14,
+            "DEX": 12,
+            "APP": 14,
+            "SIZ": 12,
+            "INT": 13,
+            "EDU": 17
+          },
+          "age": "28歳",
+          "csUrl": "https://iachara.com/view/12256482",
+          "colorName": "若葉色",
+          "partnerAddress": "七海くん"
+        }
+      ],
+      "songs": [
+        {
+          "title": "共感覚おばけ",
+          "artist": "ササノマリイ",
+          "url": "https://youtu.be/gwyrPARCd8g?si=pqAVX7LxrLUnYgbh"
+        },
+        {
+          "title": "SLEEPWALK",
+          "artist": "ヒトリエ",
+          "url": "https://youtu.be/vZQsQRLEyVQ?si=CxAp4PmAZPgqsxcY"
+        },
+        {
+          "title": "うわがき",
+          "artist": "いよわ",
+          "url": "https://youtu.be/T3Son6CzPUk?si=UMecKzbKy7EV_igd"
+        },
+        {
+          "title": "カメレオン",
+          "artist": "kingGnu",
+          "url": "https://youtu.be/BOrdMrh4uKg?si=ge-7T1lm5LtPA_UR"
+        },
+        {
+          "title": "ワンツーミーハー",
+          "artist": "ヒトリエ",
+          "url": "https://youtu.be/v76UQzws0hE?si=fqjl4sQ13_dcGx8T"
+        },
+        {
+          "title": "目眩",
+          "artist": "ヒトリエ",
+          "url": "https://youtu.be/4qGwuVv-hg4?si=zpuVM7ITI5fvk_5P"
+        },
+        {
+          "title": "フィクションブルー",
+          "artist": "Ayase",
+          "url": "https://youtu.be/tqR74vsc6Mc?si=mnufbPPvxWPrAa9q"
+        },
+        {
+          "title": "Pretender",
+          "artist": "Official髭男dism",
+          "url": "https://youtu.be/TQ8WlA2GXbk?si=yzog0GhDd_4b0c1K"
+        },
+        {
+          "title": "ノーダウト",
+          "artist": "Official髭男dism",
+          "url": "https://youtu.be/EHw005ZqCXk?si=SYbaYPMcBQk_tyou"
+        },
+        {
+          "title": "Sorrows",
+          "artist": "kingGnu",
+          "url": "https://youtu.be/UbcFMUn_ldY?si=fOPGPE3U-Z3bKsEU"
+        }
+      ],
+      "stills": [
+        {
+          "title": "共感覚1",
+          "image": "/images/共感覚1.png"
+        },
+        {
+          "image": "/images/共感覚2.png",
+          "title": "共感覚2"
+        },
+        {
+          "title": "共感覚3",
+          "image": "/images/共感覚3.png"
+        },
+        {
+          "title": "リズムン",
+          "image": "/images/リズムン.png"
+        },
+        {
+          "title": "うえからでられない",
+          "image": "/images/うえからでられない.png"
+        },
+        {
+          "title": "夏に逃げ水",
+          "image": "/images/夏に逃げ水.png"
+        },
+        {
+          "title": "墓前に陽炎",
+          "image": "/images/墓前に陽炎.png"
+        }
+      ],
+      "records": [
+        {
+          "date": "2026-01-10",
+          "scenario": "共感覚",
+          "kpc": "七海　奏詞",
+          "pc": "柚木　想",
+          "end": "END　1",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/U6CxprQT7"
+        },
+        {
+          "scenario": "君がいないと息ができない",
+          "date": "2026-02-23",
+          "kpc": "七海　奏詞",
+          "pc": "柚木　想",
+          "end": "END　1",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/YIKQJdtx7"
+        },
+        {
+          "scenario": "RISTORANTE MOONWALK",
+          "date": "2026-05-06",
+          "kpc": "-",
+          "pc": "柚木　想",
+          "end": "クリア",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/wDXyzUpbN"
+        },
+        {
+          "scenario": "うえからでられない",
+          "date": "2026-06-06",
+          "kpc": "七海　奏詞",
+          "pc": "柚木　想",
+          "end": "うえからでられない",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/g33YB6A8L"
+        },
+        {
+          "scenario": "夏に逃げ水",
+          "date": "2026-08-29",
+          "kpc": "七海　奏詞",
+          "pc": "柚木　想",
+          "end": "同じ蓮の花",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/8ztPq9g2F"
+        },
+        {
+          "scenario": "墓前に陽炎",
+          "date": "2026-09-28",
+          "kpc": "柚木　想",
+          "pc": "七海　奏詞",
+          "end": "END　A",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/coROAm4cW"
+        }
+      ],
+      "pair": "七海×柚木",
+      "relationship": {
+        "type": "恋人"
+      }
+    },
+    {
+      "id": "pair-03",
       "scenario": "ハイフェッツをなぞる病",
       "yomi": "はいふぇっつをなぞるやまい",
       "description": "これは天才と秀才の物語である。",
       "image": "/images/henrik-donnestad-t2sai-aqipi-unsplash.jpg",
       "people": [
         {
-          "color": "#2B4D51",
+          "gender": "男",
+          "eyes": "黒",
+          "hair": "高麗納戸",
+          "color": "#2C4F54",
           "family": "父、母",
           "height": "183cm",
           "name": "五十鈴　澪",
           "reading": "イスズ　レイ",
           "dislikes": "我慢、肉、漬物、声が大きい（怒鳴ってくる）人",
           "label": "HO天才",
+          "weight": "61",
           "id": "f",
           "image": "/images/五十鈴.png",
-          "quote": "「仕方ないじゃん、できちゃったんだからさ」",
+          "quote": "",
           "likes": "セックス、バニラアイス、甘えさせてくれる人",
           "birthday": "10月23日",
           "job": "画家",
@@ -31,10 +378,27 @@
             "EDU": 16
           },
           "age": "28歳",
-          "csUrl": "https://iachara.com/view/6142970"
+          "csUrl": "https://iachara.com/view/6142970",
+          "partnerAddress": "村瀬、お前",
+          "songs": [
+            {
+              "title": "愛して愛して愛して",
+              "artist": "きくお feat. 初音ミク",
+              "url": "https://youtu.be/NTrm_idbhUk"
+            },
+            {
+              "title": "ヲズワルド",
+              "artist": "煮ル果実 feat. flower",
+              "url": "https://youtu.be/mVjyVppveGY"
+            }
+          ],
+          "colorName": "高麗納戸"
         },
         {
-          "color": "#AE5765",
+          "gender": "男",
+          "eyes": "黒",
+          "hair": "茶",
+          "color": "#A25768",
           "family": "父、母",
           "height": "175cm",
           "name": "村瀬　肇",
@@ -58,7 +422,9 @@
             "EDU": 18
           },
           "age": "28歳",
-          "csUrl": "https://iachara.com/view/5911318"
+          "csUrl": "https://iachara.com/view/5911318",
+          "partnerAddress": "お前、あんた",
+          "colorName": "浅蘇芳"
         }
       ],
       "stills": [
@@ -112,219 +478,1669 @@
           "ccfoliaUrl": "https://ccfolia.com/rooms/4yWs1Prwg"
         }
       ],
-      "id": "pair-03"
+      "relationship": {
+        "type": "天才と秀才"
+      },
+      "songs": [
+        {
+          "title": "人間らしい",
+          "artist": "ユリイ・カノン feat. GUMI",
+          "url": "https://youtu.be/0qY9rsBAKPk"
+        }
+      ]
     },
     {
-      "records": [],
-      "stills": [],
+      "id": "pair-hsrj4uwytvgtrllqk6vqvd6lfe",
+      "scenario": "ロトカ・ヴォルテラの愛堕討ち",
+      "yomi": "ろとか・ヴぉるてらのあだうち",
+      "description": "「喰らわば堕ちる。惚れたら負けだとか、そんな甘いもので満足するものか」\n",
       "people": [
         {
-          "color": "#FF5722",
-          "family": "妹",
-          "height": "167cm",
-          "name": "楪",
-          "reading": "ユズリハ",
-          "dislikes": "",
-          "label": "HO2",
-          "id": "b",
-          "image": "/images/ユズリハ.png",
-          "quote": "",
-          "likes": "",
-          "birthday": "8月20日",
-          "job": "薬師",
+          "gender": "男",
+          "eyes": "黒",
+          "hair": "黒",
+          "color": "#596327",
+          "height": "184",
+          "name": "竜胆　紡久",
+          "reading": "りんどう　つむぐ",
+          "dislikes": "はっきりしないこと、煙草",
+          "crop": "{\"x\":-21.67,\"y\":25,\"z\":1.47}",
+          "label": "HO1",
+          "weight": "81",
+          "id": "char-lqqkghtchvhjbmkoof23jhhkfm",
+          "image": "/images/紡久.png",
+          "likes": "真っ直ぐな人間、和食",
+          "birthday": "4月5日",
+          "job": "極道",
           "stats": {
-            "STR": 10,
-            "CON": 16,
-            "POW": 16,
-            "DEX": 16,
-            "APP": 13,
-            "SIZ": 11,
-            "INT": 14,
+            "STR": 18,
+            "CON": 13,
+            "POW": 12,
+            "DEX": 14,
+            "APP": 15,
+            "SIZ": 15,
+            "INT": 13,
             "EDU": 17
           },
-          "age": "30歳",
-          "csUrl": "https://iachara.com/view/5628120"
+          "age": "24",
+          "songs": [
+            {
+              "title": "インザバックルーム",
+              "artist": "syudou",
+              "url": "https://youtu.be/eW620xcBnVE"
+            },
+            {
+              "title": "公然の秘密",
+              "artist": "椎名林檎",
+              "url": "https://youtu.be/ETtDJz9t09U"
+            },
+            {
+              "title": "愛のけだもの",
+              "artist": "神はサイコロを振らない × キタニタツヤ",
+              "url": "https://youtu.be/VaNQnNbqvos"
+            },
+            {
+              "title": "ファムファタル",
+              "artist": "ケダルイ",
+              "url": "https://youtu.be/FCj3rAeDfL0"
+            },
+            {
+              "title": "紗痲",
+              "artist": "煮ル果実",
+              "url": "https://youtu.be/tQWMArNo9F0"
+            },
+            {
+              "title": "キュートなカノジョ",
+              "artist": "syudou feat. 可不",
+              "url": "https://youtu.be/oFmup8lxUHw"
+            }
+          ],
+          "csUrl": "https://iachara.com/view/3055546",
+          "partnerAddress": "御門、あんた",
+          "colorName": "海松色",
+          "family": "父、母"
         },
         {
-          "color": "#3A8FB7",
-          "family": "？？？",
-          "height": "194cm",
-          "name": "千草",
-          "reading": "チグサ",
-          "dislikes": "難しい話、研究者",
-          "label": "HO1",
-          "id": "a",
-          "image": "/images/チグサ.png",
-          "quote": "",
-          "likes": "肉",
-          "birthday": "？？？",
-          "job": "？？？",
+          "gender": "男",
+          "eyes": "藤",
+          "hair": "桜鼠",
+          "color": "#BAA7CC",
+          "origin": "京都",
+          "height": "177",
+          "name": "御門　龍太郎",
+          "reading": "みかど　りゅうたろう",
+          "dislikes": "脳筋、濃い味付けのもの、辛いもの（舌が馬鹿になる、らしい）",
+          "crop": "{\"x\":-18.61,\"y\":35.56,\"z\":1.69}",
+          "label": "HO2",
+          "weight": "62",
+          "id": "char-my5sc677hbafvdakok23xr5u2a",
+          "image": "/images/龍太郎.png",
+          "likes": "落語、ギャンブル、素直な人",
+          "birthday": "9月9日",
+          "job": "落語家",
+          "songs": [
+            {
+              "title": "化け猫",
+              "artist": "キタニタツヤ",
+              "url": "https://www.youtube.com/watch?v=lMZUE2SvF_c"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=xZdh1klOz9o&list=OLAK5uy_l4gU0RM5Amb0QNTJHRI8Zc9OZa5k0SA_E",
+              "artist": "福山雅治",
+              "title": "聖域"
+            },
+            {
+              "title": "リードコントロール",
+              "artist": "なるみや",
+              "url": "https://youtu.be/TLWJIPGlFW4"
+            },
+            {
+              "title": "猿芝居",
+              "artist": "なとり",
+              "url": "https://youtu.be/bjYG08Cdix4"
+            },
+            {
+              "title": "Casino",
+              "artist": "Azari feat. flower",
+              "url": "https://youtu.be/96lIO4tnpNo"
+            }
+          ],
           "stats": {
-            "STR": 19,
-            "CON": 20,
-            "POW": 14,
-            "DEX": 17,
-            "APP": 6,
-            "SIZ": 16,
-            "INT": 15,
-            "EDU": 13
+            "STR": 8,
+            "CON": 10,
+            "POW": 16,
+            "DEX": 14,
+            "APP": 17,
+            "SIZ": 14,
+            "INT": 18,
+            "EDU": 19
           },
-          "age": "？？？",
-          "csUrl": "https://iachara.com/view/5906934"
+          "age": "34",
+          "csUrl": "https://iachara.com/view/3062835",
+          "partnerAddress": "紡久ちゃん、お坊ちゃん",
+          "colorName": "藤色"
         }
       ],
-      "scenario": "野狗子と薬師",
-      "tone": null,
-      "yomi": "やくしとくすし",
-      "pair": "千草×楪",
-      "id": "pair-01",
-      "image": "/images/再生した日本と富士山の大絶景.png",
-      "description": "息をし続けるために、明日を迎えるために、世界を壊さないために。\nそのためにあなたは、犬と散歩をする。"
-    },
-    {
+      "songs": [
+        {
+          "artist": "Creepy Nuts",
+          "title": "堕天",
+          "url": "https://www.youtube.com/watch?v=HRL5Cp_mPeo"
+        },
+        {
+          "title": "喧嘩上等",
+          "artist": "東京事変",
+          "url": "https://youtu.be/JxJbMizDbm0"
+        },
+        {
+          "title": "獣ゆく細道",
+          "artist": "椎名林檎と宮本浩次",
+          "url": "https://youtu.be/tIe-kXTmj3E"
+        }
+      ],
       "records": [
         {
-          "date": "2026-01-10",
-          "scenario": "共感覚",
-          "kpc": "七海　奏詞",
-          "pc": "柚木　想",
-          "end": "END　1",
-          "ccfoliaUrl": "https://ccfolia.com/rooms/U6CxprQT7"
+          "scenario": "ロトカ・ヴォルテラの愛堕討ち",
+          "date": ""
         },
         {
-          "scenario": "君がいないと息ができない",
-          "date": "2026-02-23",
-          "kpc": "七海　奏詞",
-          "pc": "柚木　想",
-          "end": "END　1",
-          "ccfoliaUrl": "https://ccfolia.com/rooms/YIKQJdtx7"
+          "scenario": "The Hog Game",
+          "date": ""
         },
         {
-          "scenario": "RISTORANTE MOONWALK",
-          "date": "2026-05-06",
-          "kpc": "-",
-          "pc": "柚木　想",
-          "end": "クリア",
-          "ccfoliaUrl": "https://ccfolia.com/rooms/wDXyzUpbN"
+          "scenario": "伽圉",
+          "date": ""
+        },
+        {
+          "scenario": "ParaDogs Converge",
+          "date": ""
+        },
+        {
+          "scenario": "檻幻",
+          "date": ""
+        },
+        {
+          "scenario": "キスせえ",
+          "date": ""
         },
         {
           "scenario": "うえからでられない",
-          "date": "2026-06-06",
-          "kpc": "七海　奏詞",
-          "pc": "柚木　想",
-          "end": "うえからでられない",
-          "ccfoliaUrl": "https://ccfolia.com/rooms/g33YB6A8L"
+          "date": ""
         },
         {
-          "scenario": "夏に逃げ水",
-          "date": "2026-08-29",
-          "kpc": "七海　奏詞",
-          "pc": "柚木　想",
-          "end": "同じ蓮の花",
-          "ccfoliaUrl": "https://ccfolia.com/rooms/8ztPq9g2F"
+          "scenario": "暑いと寒い",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/HW75RhnwS"
         },
         {
-          "scenario": "墓前に陽炎",
-          "date": "2026-09-28",
-          "kpc": "柚木　想",
-          "pc": "七海　奏詞",
-          "end": "END　A",
-          "ccfoliaUrl": "https://ccfolia.com/rooms/coROAm4cW"
+          "scenario": "人含草",
+          "date": ""
+        },
+        {
+          "scenario": "ひとかわむいたら",
+          "date": ""
+        },
+        {
+          "scenario": "酒に酔うリス、林檎の発酵",
+          "date": ""
+        },
+        {
+          "scenario": "煙に抱かせてやるものか",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/AeZ62brKa"
+        },
+        {
+          "scenario": "惑溺デリュードープ",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/xID18yhEl"
+        },
+        {
+          "scenario": "拝啓、愛しの『』へ",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/YlnJV4FyI"
         }
       ],
-      "stills": [
-        {
-          "title": "共感覚1",
-          "image": "/images/共感覚1.png"
-        },
-        {
-          "image": "/images/共感覚2.png",
-          "title": "共感覚2"
-        },
-        {
-          "title": "共感覚3",
-          "image": "/images/共感覚3.png"
-        },
-        {
-          "title": "リズムン",
-          "image": "/images/リズムン.png"
-        },
-        {
-          "title": "うえからでられない",
-          "image": "/images/うえからでられない.png"
-        },
-        {
-          "title": "夏に逃げ水",
-          "image": "/images/夏に逃げ水.png"
-        },
-        {
-          "title": "墓前に陽炎",
-          "image": "/images/墓前に陽炎.png"
-        }
-      ],
+      "relationship": {
+        "type": "知人"
+      }
+    },
+    {
+      "id": "pair-import-12729197",
+      "scenario": "刻の牢獄",
+      "yomi": "ときのろうごく",
       "people": [
         {
-          "color": "#73B8E2",
+          "gender": "男",
+          "eyes": "コバルトブルー",
+          "hair": "ミッドナイトブルー",
+          "color": "#001D42",
           "family": "なし",
-          "height": "179cm",
-          "name": "七海　奏詞",
-          "reading": "ナナミ　ソウジ",
-          "dislikes": "騒音",
+          "height": "182",
+          "name": "香月　鏡夜",
+          "reading": "こうづき　きょうや",
+          "dislikes": "人混みに入ること、ピーマン、暗い場所",
+          "crop": "{\"x\":1.11,\"y\":-3.89,\"z\":0.83}",
           "label": "KPC",
-          "id": "c",
-          "image": "/images/七海.png",
-          "quote": "",
-          "likes": "音楽を聴くこと、作詞、コーヒー",
-          "birthday": "1月21日",
-          "job": "営業職",
+          "weight": "65",
+          "id": "char-import-12729197-1",
+          "image": "/images/鏡夜.png",
+          "likes": "漬物、散歩、人混みを眺めること",
+          "birthday": "10月29日",
+          "job": "神職",
+          "stats": {
+            "STR": 10,
+            "CON": 12,
+            "POW": 16,
+            "DEX": 9,
+            "APP": 16,
+            "SIZ": 14,
+            "INT": 14,
+            "EDU": 13
+          },
+          "age": "23",
+          "csUrl": "https://iachara.com/view/12729197",
+          "colorName": "ミッドナイトブルー",
+          "partnerAddress": "湊汰",
+          "songs": [
+            {
+              "title": "地球儀",
+              "artist": "米津玄師",
+              "url": "https://youtu.be/VUsURj_OYdA"
+            }
+          ]
+        },
+        {
+          "gender": "男",
+          "color": "#BADCAD",
+          "family": "なし",
+          "height": "171",
+          "name": "草薙　湊汰",
+          "reading": "くさなぎ　そうた",
+          "dislikes": "海、一人でいること",
+          "crop": "{\"x\":1.11,\"y\":-5.83,\"z\":0.77}",
+          "label": "PC",
+          "id": "char-import-12729197-2",
+          "image": "/images/湊汰.png",
+          "likes": "水槽(ペンギンとか小さい魚とか)",
+          "job": "大学生",
+          "stats": {
+            "STR": 13,
+            "CON": 16,
+            "POW": 14,
+            "DEX": 14,
+            "APP": 13,
+            "SIZ": 12,
+            "INT": 17,
+            "EDU": 15
+          },
+          "age": "21",
+          "csUrl": "https://iachara.com/view/3693558",
+          "colorName": "薄萌葱",
+          "birthday": "11月15日",
+          "partnerAddress": "鏡夜さん"
+        }
+      ],
+      "stills": [],
+      "records": [
+        {
+          "scenario": "狂濤",
+          "date": ""
+        },
+        {
+          "scenario": "刻の牢獄",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/Dd753mqVr"
+        }
+      ],
+      "relationship": {
+        "type": "友達"
+      }
+    },
+    {
+      "id": "pair-import-13656515",
+      "scenario": "NapFrappe",
+      "yomi": "なっぷふらっぺ",
+      "people": [
+        {
+          "gender": "男",
+          "eyes": "ピンク",
+          "hair": "白",
+          "color": "#E03D6A",
+          "height": "149",
+          "name": "光野　那由多",
+          "partnerAddress": "律、ルアン",
+          "reading": "こうの なゆた",
+          "label": "HO1",
+          "id": "char-import-13656515-1",
+          "job": "国家警察",
+          "stats": {
+            "STR": 12,
+            "CON": 13,
+            "POW": 15,
+            "DEX": 14,
+            "APP": 15,
+            "SIZ": 10,
+            "INT": 15,
+            "EDU": 17
+          },
+          "age": "25",
+          "csUrl": "https://iachara.com/view/13656515",
+          "colorName": "ラズベリーロゼ",
+          "likes": "子供、食事",
+          "dislikes": "人道に反すること",
+          "family": "なし"
+        },
+        {
+          "gender": "男",
+          "eyes": "ロイヤルブルー",
+          "hair": "金",
+          "color": "#02428C",
+          "origin": "日本",
+          "height": "166",
+          "name": "Luan・Ward",
+          "partnerAddress": "ナユタ",
+          "reading": "ルアン・ウォード",
+          "colorName": "ロイヤルブルー",
+          "dislikes": "辛いもの、活字の本",
+          "label": "HO2",
+          "weight": "56",
+          "id": "char-import-13656515-2",
+          "likes": "ハンバーグ、プリン、アンドロイド",
+          "job": "学生",
+          "stats": {
+            "STR": 11,
+            "CON": 14,
+            "POW": 16,
+            "DEX": 12,
+            "APP": 13,
+            "SIZ": 14,
+            "INT": 15,
+            "EDU": 14
+          },
+          "age": "15",
+          "csUrl": "https://iachara.com/view/13657425"
+        }
+      ],
+      "relationship": {
+        "type": "友達"
+      },
+      "stills": [],
+      "records": []
+    },
+    {
+      "id": "pair-import-13759404",
+      "scenario": "ようこそ！迷冥市役所都市伝説課へ！",
+      "yomi": "ようこそめいめいしやくしょとしでんせつかへ",
+      "people": [
+        {
+          "id": "char-import-13759404-1",
+          "label": "HO1",
+          "name": "蛇目",
+          "csUrl": "https://iachara.com/view/13759404",
+          "reading": "じゃのめ",
+          "job": "公務員",
+          "age": "28",
+          "gender": "男",
+          "height": "185",
+          "weight": "79",
+          "hair": "サイプレスグリーン",
+          "eyes": "金",
+          "likes": "子供、甘いもの",
+          "dislikes": "暴力",
+          "color": "#264939",
+          "stats": {
+            "STR": 14,
+            "CON": 12,
+            "POW": 24,
+            "DEX": 13,
+            "APP": 14,
+            "SIZ": 15,
+            "INT": 16,
+            "EDU": 14
+          },
+          "colorName": "サイプレスグリーン",
+          "partnerAddress": "狛ちゃん",
+          "songs": [
+            {
+              "title": "君の神様になりたい。",
+              "artist": "カンザキイオリ feat. 初音ミク",
+              "url": "https://youtu.be/X5kQR92kYn0"
+            }
+          ]
+        },
+        {
+          "id": "char-import-13759404-2",
+          "label": "HO2",
+          "name": "狛",
+          "csUrl": "https://iachara.com/view/13758630",
+          "reading": "こま",
+          "job": "都市伝説課職員",
+          "age": "23",
+          "gender": "男",
+          "height": "165",
+          "birthday": "3月13日",
+          "likes": "栗しぐれ、かりんとう、ぶり大根",
+          "dislikes": "海外のスパイス系の料理",
+          "color": "#FCC800",
+          "stats": {
+            "STR": 16,
+            "CON": 16,
+            "POW": 20,
+            "DEX": 14,
+            "APP": 12,
+            "SIZ": 11,
+            "INT": 11,
+            "EDU": 15
+          },
+          "colorName": "向日葵色",
+          "partnerAddress": "蛇目さん、センパイ",
+          "songs": [
+            {
+              "title": "ひたむき",
+              "artist": "SUPER BEAVER",
+              "url": "https://youtu.be/rOheZgDIPUs"
+            }
+          ]
+        }
+      ],
+      "stills": [],
+      "records": [
+        {
+          "scenario": "ようこそ！迷冥市役所都市伝説課へ！",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/L6IFFV4DO"
+        }
+      ],
+      "relationship": {
+        "type": "先輩後輩、バディ"
+      },
+      "songs": [
+        {
+          "title": "名前を呼ぶよ",
+          "artist": "SUPER BEAVER",
+          "url": "https://youtu.be/gTePfOIDLao"
+        },
+        {
+          "title": "ぼくらの",
+          "artist": "Eve",
+          "url": "https://youtu.be/exOi_zsOHwM"
+        }
+      ]
+    },
+    {
+      "id": "pair-import-14664422",
+      "scenario": "怪物おにいちゃん",
+      "yomi": "かいぶつおにいちゃん",
+      "people": [
+        {
+          "id": "char-import-14664422-1",
+          "label": "KPC",
+          "name": "？？？",
+          "csUrl": ""
+        },
+        {
+          "id": "char-import-14664422-2",
+          "label": "PC",
+          "name": "安住　雅臣",
+          "csUrl": "https://iachara.com/view/14664422",
+          "reading": "あずみ まさおみ",
+          "job": "高校生",
+          "age": "16",
+          "gender": "男",
+          "height": "169",
+          "hair": "黒",
+          "eyes": "黒",
+          "birthday": "10月14日",
+          "likes": "チンチラ、弓道、ハンバーガー",
+          "dislikes": "生魚、過度に騒がしい場所、人を待たせること",
+          "color": "#622D18",
+          "stats": {
+            "STR": 13,
+            "CON": 12,
+            "POW": 14,
+            "DEX": 14,
+            "APP": 12,
+            "SIZ": 12,
+            "INT": 15,
+            "EDU": 10
+          },
+          "colorName": "セピア",
+          "family": "父、母、チンチラ（大福）"
+        }
+      ],
+      "stills": [],
+      "records": []
+    },
+    {
+      "id": "pair-import-14694192",
+      "scenario": "鰯と柊",
+      "yomi": "いわしとひいらぎ",
+      "people": [
+        {
+          "gender": "女",
+          "eyes": "ピンク",
+          "hair": "ピンク",
+          "color": "#FFE4E1",
+          "family": "なし",
+          "height": "158",
+          "name": "文　撫子",
+          "partnerAddress": "菖蒲くん、菖蒲（信者の前）",
+          "reading": "かざり なでしこ",
+          "colorName": "ミスティローズ",
+          "dislikes": "勉強、教祖らしく大人しくしていること",
+          "label": "HO1",
+          "weight": "56",
+          "id": "char-import-14694192-1",
+          "likes": "花、お喋り",
+          "birthday": "9月12日",
+          "job": "教祖",
+          "stats": {
+            "STR": 12,
+            "CON": 13,
+            "POW": 14,
+            "DEX": 11,
+            "APP": 16,
+            "SIZ": 12,
+            "INT": 12,
+            "EDU": 13
+          },
+          "age": "19",
+          "csUrl": "https://iachara.com/view/14694192"
+        },
+        {
+          "gender": "男",
+          "eyes": "菖蒲",
+          "hair": "黒",
+          "color": "#674196",
+          "height": "183",
+          "name": "聖　菖蒲",
+          "partnerAddress": "教祖様、撫子",
+          "reading": "ひじり あやめ",
+          "colorName": "菖蒲色（しょうぶいろ）",
+          "dislikes": "勉強",
+          "label": "HO2",
+          "weight": "77",
+          "id": "char-import-14694192-2",
+          "likes": "撫子",
+          "birthday": "6月6日",
+          "job": "宗教家",
+          "stats": {
+            "STR": 14,
+            "CON": 15,
+            "POW": 16,
+            "DEX": 17,
+            "APP": 15,
+            "SIZ": 15,
+            "INT": 14,
+            "EDU": 13
+          },
+          "age": "28",
+          "csUrl": "https://iachara.com/view/14692908"
+        }
+      ],
+      "relationship": {
+        "type": "幼馴染"
+      },
+      "stills": [],
+      "records": []
+    },
+    {
+      "id": "pair-import-2581844",
+      "scenario": "キルキルイキル",
+      "yomi": "きるきるいきる",
+      "people": [
+        {
+          "gender": "男",
+          "eyes": "黒",
+          "hair": "黒",
+          "color": "#398B9C",
+          "height": "178",
+          "name": "夜城　右京",
+          "reading": "やしろ うきょう",
+          "colorName": "オーシャンティール",
+          "dislikes": "抹茶味のもの、豆やナッツ類、人参",
+          "label": "PC1",
+          "weight": "69",
+          "id": "char-import-2581844-1",
+          "likes": "生き物、パンケーキ、ハンバーグ",
+          "birthday": "9月29日",
+          "job": "大学生",
+          "stats": {
+            "STR": 11,
+            "CON": 13,
+            "POW": 16,
+            "DEX": 14,
+            "APP": 10,
+            "SIZ": 14,
+            "INT": 15,
+            "EDU": 16
+          },
+          "age": "21",
+          "csUrl": "https://iachara.com/view/2581844",
+          "partnerAddress": "依和",
+          "songs": [
+            {
+              "title": "Alice",
+              "artist": "古川本舗 feat. 初音ミク",
+              "url": "https://youtu.be/q0FWnn67LMs"
+            },
+            {
+              "title": "海の幽霊",
+              "artist": "米津玄師",
+              "url": "https://youtu.be/1s84rIhPuhk"
+            }
+          ]
+        },
+        {
+          "gender": "男",
+          "eyes": "黒",
+          "hair": "ピンク",
+          "color": "#FEC7EB",
+          "height": "172",
+          "name": "朝比奈　依和",
+          "reading": "あさひな いより",
+          "label": "PC2",
+          "weight": "63",
+          "id": "char-import-2581844-2",
+          "birthday": "5月31日",
+          "job": "フリーター",
+          "songs": [
+            {
+              "title": "君の脈で踊りたかった",
+              "artist": "ピコン",
+              "url": "https://youtu.be/O0IKk2C4kzg"
+            }
+          ],
+          "stats": {
+            "STR": 12,
+            "CON": 14,
+            "POW": 11,
+            "DEX": 8,
+            "APP": 15,
+            "SIZ": 13,
+            "INT": 9,
+            "EDU": 18
+          },
+          "age": "25",
+          "csUrl": "https://iachara.com/view/2557883",
+          "partnerAddress": "右京"
+        }
+      ],
+      "songs": [
+        {
+          "title": "No title",
+          "artist": "Reol",
+          "url": "https://youtu.be/LfephiFN76E"
+        },
+        {
+          "title": "ラストリゾート",
+          "artist": "Ayase feat. 初音ミク",
+          "url": "https://youtu.be/eZ0E3Rkv0NA"
+        },
+        {
+          "title": "オレンジ",
+          "artist": "トーマ feat. 初音ミク",
+          "url": "https://youtu.be/fxtUexEKOF8"
+        }
+      ],
+      "stills": [],
+      "records": [],
+      "relationship": {
+        "type": "幼馴染、親友"
+      }
+    },
+    {
+      "id": "pair-import-2768906",
+      "scenario": "McGuffin",
+      "yomi": "まくがふぃん",
+      "people": [
+        {
+          "gender": "男",
+          "eyes": "水色",
+          "hair": "黒",
+          "color": "#3F51B5",
+          "height": "172",
+          "name": "夜三　真白",
+          "reading": "よるみ　ましろ",
+          "crop": "{\"x\":-6.39,\"y\":1.94,\"z\":1}",
+          "label": "HO1",
+          "id": "char-import-2768906-1",
+          "image": "/images/真白.png",
+          "birthday": "12月13日",
+          "job": "刑事",
+          "songs": [
+            {
+              "title": "カムパネルラ",
+              "artist": "米津玄師",
+              "url": "https://www.youtube.com/watch?v=XeFQJ6-XoD0"
+            },
+            {
+              "title": "パノプティコン",
+              "artist": "キタニタツヤ",
+              "url": "https://youtu.be/H_Z15gXv8WY"
+            },
+            {
+              "title": "冷たい渦",
+              "artist": "キタニタツヤ",
+              "url": "https://youtu.be/lnVKyT-ooWY"
+            }
+          ],
+          "stats": {
+            "STR": 10,
+            "CON": 10,
+            "POW": 11,
+            "DEX": 11,
+            "APP": 6,
+            "SIZ": 13,
+            "INT": 14,
+            "EDU": 17
+          },
+          "age": "29",
+          "csUrl": "https://iachara.com/view/2768906",
+          "colorName": "インディゴ",
+          "partnerAddress": "磨墨",
+          "likes": "酒、読書、家",
+          "dislikes": "冬、お化け屋敷",
+          "family": "父、母、兄（4歳上）"
+        },
+        {
+          "gender": "男",
+          "eyes": "蜜柑色",
+          "hair": "白",
+          "color": "#F08300",
+          "height": "179",
+          "name": "朝陽　磨墨",
+          "reading": "あさひ　ますみ",
+          "dislikes": "事務仕事、我慢、性根の腐ったやつ",
+          "crop": "{\"x\":6.67,\"y\":11.67,\"z\":1.23}",
+          "label": "HO2",
+          "weight": "68",
+          "id": "char-import-2768906-2",
+          "image": "/images/磨墨.png",
+          "likes": "焼酎、味の濃いもの、辛いもの",
+          "skin": "褐色",
+          "birthday": "7月17日",
+          "job": "刑事",
+          "songs": [
+            {
+              "title": "IMAGINARY LIKE THE JUSTICE",
+              "artist": "ナナホシ管弦楽団",
+              "url": "https://www.youtube.com/watch?v=_Av1NkJQkkU"
+            },
+            {
+              "title": "心臓",
+              "artist": "TOOBOE",
+              "url": "https://www.youtube.com/watch?v=pjkOB8rXs6E"
+            }
+          ],
+          "stats": {
+            "STR": 11,
+            "CON": 13,
+            "POW": 12,
+            "DEX": 16,
+            "APP": 15,
+            "SIZ": 14,
+            "INT": 17,
+            "EDU": 14
+          },
+          "age": "29",
+          "csUrl": "https://iachara.com/view/3428278",
+          "colorName": "蜜柑色",
+          "partnerAddress": "真白、真白ちゃん"
+        }
+      ],
+      "songs": [
+        {
+          "title": "午夜の待ち合わせ",
+          "artist": " Hello Sleepwalkers",
+          "url": "https://www.youtube.com/watch?v=J69oCCM1EcI"
+        },
+        {
+          "title": " 逃走劇",
+          "url": "https://www.youtube.com/watch?v=9hzCI5TJEmQ",
+          "artist": "キタニタツヤ"
+        },
+        {
+          "title": "スカー",
+          "url": "https://www.youtube.com/watch?v=pb_fwnVamdI",
+          "artist": "キタニタツヤ"
+        },
+        {
+          "title": "感電",
+          "artist": "米津玄師",
+          "url": "https://youtu.be/UFQEttrn6CQ"
+        },
+        {
+          "title": "悪魔の子",
+          "artist": "ヒグチアイ",
+          "url": "https://youtu.be/N4F3bjlL_H4"
+        },
+        {
+          "title": "ANTI-HERO",
+          "artist": "SEKAI NO OWARI",
+          "url": "https://youtu.be/v9V5aByfeCM"
+        },
+        {
+          "title": "命のユースティティア",
+          "artist": "Neru feat. 鏡音レン",
+          "url": "https://youtu.be/4lJ1zps776k"
+        }
+      ],
+      "stills": [],
+      "records": [
+        {
+          "scenario": "McGuffin",
+          "date": ""
+        },
+        {
+          "scenario": "ラストダンスは夜明けまで",
+          "date": ""
+        },
+        {
+          "scenario": "面会室",
+          "date": ""
+        },
+        {
+          "scenario": "だって君を害するから",
+          "date": ""
+        },
+        {
+          "scenario": "惡情華人街",
+          "date": ""
+        },
+        {
+          "scenario": "檻幻",
+          "date": ""
+        },
+        {
+          "scenario": "酒は飲んでものまれぬ盃",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/SNvInmR6D"
+        },
+        {
+          "scenario": "終夜",
+          "date": ""
+        },
+        {
+          "scenario": "君の眷属になりたい",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/gqBBZWxh8"
+        },
+        {
+          "scenario": "副題：世界の終焉を覆す奇跡的魔術XXX-Ⅱ",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/eT1Z2rr2u"
+        }
+      ],
+      "relationship": {
+        "type": "バディ"
+      }
+    },
+    {
+      "id": "pair-import-3118657",
+      "scenario": "口渇ルルパ",
+      "yomi": "こうかつるるぱ",
+      "description": "君と僕は2人で1つ、わかつことはないだろう――― そうだろ、ルルパ",
+      "people": [
+        {
+          "id": "char-import-3118657-1",
+          "label": "HOフォーク",
+          "name": "珀狼",
+          "reading": "はくろう",
+          "age": "14",
+          "gender": "男",
+          "height": "162",
+          "hair": "黒",
+          "eyes": "オレンジ",
+          "skin": "褐色",
+          "likes": "クッキー（シンプルなやつ）、勉強、日向ぼっこ",
+          "partnerAddress": "虎珀",
+          "stats": {
+            "STR": 17,
+            "CON": 18,
+            "POW": 13,
+            "DEX": 8,
+            "APP": 7,
+            "SIZ": 12,
+            "INT": 15,
+            "EDU": 7
+          },
+          "csUrl": "https://iachara.com/view/3118657",
+          "songs": [
+            {
+              "title": "逆夢",
+              "artist": "King Gnu",
+              "url": "https://youtu.be/M6gcoDN9jBc"
+            },
+            {
+              "title": "優しい彗星",
+              "artist": "YOASOBI",
+              "url": "https://youtu.be/VyvhvlYvRnc"
+            },
+            {
+              "title": "花の塔",
+              "artist": "さユり",
+              "url": "https://youtu.be/H2r25lVcIHw"
+            }
+          ],
+          "color": "#F28500",
+          "colorName": "タンジェリン",
+          "dislikes": "特になし"
+        },
+        {
+          "id": "char-import-3118657-2",
+          "label": "HOナイフ",
+          "name": "虎珀",
+          "reading": "こはく",
+          "age": "14",
+          "gender": "男",
+          "height": "176",
+          "weight": "62",
+          "hair": "白に黒メッシュ",
+          "eyes": "アイスブルー",
+          "color": "#39C5D4",
+          "colorName": "シアンブルー",
+          "likes": "食事、肉、日向ぼっこ、風呂",
+          "dislikes": "じっとしていること、勉強",
+          "partnerAddress": "珀狼",
+          "stats": {
+            "STR": 13,
+            "CON": 14,
+            "POW": 16,
+            "DEX": 17,
+            "APP": 16,
+            "SIZ": 14,
+            "INT": 12,
+            "EDU": 6
+          },
+          "csUrl": "https://iachara.com/view/5027898",
+          "songs": [
+            {
+              "title": "ひまわりの約束",
+              "artist": "秦 基博",
+              "url": "https://youtu.be/rKsQ-3N-Bks"
+            }
+          ]
+        }
+      ],
+      "relationship": {
+        "type": "片割れ"
+      },
+      "stills": [],
+      "records": [],
+      "songs": [
+        {
+          "title": "片っぽ",
+          "artist": "eill",
+          "url": "https://youtu.be/If_YLLnYYM4"
+        },
+        {
+          "title": "桜流し",
+          "artist": "宇多田ヒカル",
+          "url": "https://youtu.be/5GUHzOvKG8g"
+        },
+        {
+          "title": "オレンジ",
+          "artist": "トーマ feat. 初音ミク",
+          "url": "https://youtu.be/fxtUexEKOF8"
+        },
+        {
+          "title": "裸の勇者",
+          "artist": "Vaundy",
+          "url": "https://youtu.be/FT0GKCuSaW0"
+        },
+        {
+          "title": "カトラリー",
+          "artist": "有機酸 feat. 初音ミク",
+          "url": "https://youtu.be/HHhFX9zUV2s"
+        },
+        {
+          "title": "ハナタバ",
+          "artist": "MIMI feat. 可不",
+          "url": "https://youtu.be/7xht3kQO_TM"
+        }
+      ]
+    },
+    {
+      "id": "pair-import-3430112",
+      "scenario": "ウロボロスの献花",
+      "yomi": "うろぼろすのけんか",
+      "people": [
+        {
+          "gender": "男",
+          "color": "#9E3D3F",
+          "family": "父、母、弟（5歳下）、愛犬",
+          "height": "186",
+          "name": "百合　義司",
+          "partnerAddress": "先生、柴咲",
+          "reading": "ゆり　よしかず",
+          "colorName": "蘇枋",
+          "dislikes": "話の通じない相手、煙草",
+          "crop": "{\"x\":0.28,\"y\":-4.72,\"z\":0.86}",
+          "label": "HO1",
+          "id": "char-import-3430112-1",
+          "image": "/images/百合.png",
+          "likes": "優秀な人、素直な子供、一品料理",
+          "birthday": "7月24日",
+          "job": "刑事",
+          "songs": [
+            {
+              "title": "PINK",
+              "artist": "キタニタツヤ",
+              "url": "https://www.youtube.com/watch?v=obsbr57gB6w"
+            },
+            {
+              "title": "フフィクサー",
+              "artist": "ぬゆり",
+              "url": "https://www.youtube.com/watch?v=srH34Tjjo9U"
+            },
+            {
+              "title": "本当は夜の端まで、",
+              "artist": "MAISONdes",
+              "url": "https://www.youtube.com/watch?v=sW8805PHK68"
+            }
+          ],
+          "stats": {
+            "STR": 10,
+            "CON": 15,
+            "POW": 14,
+            "DEX": 11,
+            "APP": 6,
+            "SIZ": 16,
+            "INT": 16,
+            "EDU": 16
+          },
+          "age": "35",
+          "csUrl": "https://iachara.com/view/3430112"
+        },
+        {
+          "gender": "男",
+          "eyes": "竜胆色",
+          "hair": "黒",
+          "color": "#9079AD",
+          "height": "177",
+          "name": "柴咲　竜胆",
+          "partnerAddress": "義司さん",
+          "reading": "しばさき りんどう",
+          "colorName": "竜胆色",
+          "dislikes": "脂っこいもの",
+          "crop": "{\"x\":-3.06,\"y\":-11.11,\"z\":0.84}",
+          "label": "HO2",
+          "weight": "61",
+          "id": "char-import-3430112-2",
+          "image": "/images/竜胆.png",
+          "likes": "人間観察",
+          "birthday": "8月31日",
+          "job": "精神科医",
+          "stats": {
+            "STR": 8,
+            "CON": 8,
+            "POW": 18,
+            "DEX": 11,
+            "APP": 15,
+            "SIZ": 14,
+            "INT": 17,
+            "EDU": 15
+          },
+          "age": "28",
+          "csUrl": "https://iachara.com/view/3430031",
+          "songs": [
+            {
+              "title": "モニタリング",
+              "artist": "DECO*27 feat. 初音ミク",
+              "url": "https://youtu.be/kbNdx0yqbZE"
+            }
+          ]
+        }
+      ],
+      "relationship": {
+        "type": "医者と患者"
+      },
+      "songs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Fj0gkJ3Thqc",
+          "title": "Placebo",
+          "artist": "蜂屋ななし"
+        }
+      ],
+      "stills": [],
+      "records": [
+        {
+          "scenario": "ウロボロスの献花",
+          "date": ""
+        },
+        {
+          "scenario": "クヴァール",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/MQNpCM23r"
+        },
+        {
+          "scenario": "3号室のネオンテトラ",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/6OaV-jtyH"
+        }
+      ]
+    },
+    {
+      "id": "pair-import-4329269",
+      "scenario": "累卵",
+      "yomi": "るいらん",
+      "people": [
+        {
+          "id": "char-import-4329269-1",
+          "label": "HO1",
+          "name": "葵　柊奈",
+          "csUrl": "https://iachara.com/view/4329269",
+          "reading": "あおい ひな",
+          "job": "退魔師",
+          "age": "16",
+          "gender": "女",
+          "height": "161",
+          "hair": "黒",
+          "eyes": "青",
+          "birthday": "3月1日",
+          "likes": "きな粉餅、おかき、体を動かすこと",
+          "color": "#4D5AAF",
+          "stats": {
+            "STR": 14,
+            "CON": 10,
+            "POW": 16,
+            "DEX": 14,
+            "APP": 14,
+            "SIZ": 13,
+            "INT": 15,
+            "EDU": 10
+          },
+          "colorName": "花色",
+          "partnerAddress": "燻さん",
+          "family": "父、母、妹（4歳下）"
+        },
+        {
+          "id": "char-import-4329269-2",
+          "label": "HO2",
+          "name": "紫焔　燻",
+          "csUrl": "https://iachara.com/view/12569212",
+          "reading": "しえん くゆり",
+          "job": "退魔師",
+          "age": "27",
+          "gender": "男",
+          "height": "186",
+          "weight": "72",
+          "hair": "白に近い灰色",
+          "eyes": "花紫",
+          "birthday": "2月4日",
+          "likes": "特になし",
+          "dislikes": "特になし",
+          "color": "#745399",
+          "stats": {
+            "STR": 17,
+            "CON": 8,
+            "POW": 17,
+            "DEX": 13,
+            "APP": 14,
+            "SIZ": 15,
+            "INT": 15,
+            "EDU": 18
+          },
+          "colorName": "江戸紫",
+          "partnerAddress": "君、柊奈",
+          "songs": [
+            {
+              "title": "夜咄ディセイブ",
+              "artist": "じん feat. IA",
+              "url": "https://youtu.be/aPDaFGqMX4I"
+            },
+            {
+              "title": "一途",
+              "artist": "King Gnu",
+              "url": "https://youtu.be/hm1na9R2uYA"
+            },
+            {
+              "title": "アウトサイダー",
+              "artist": "Eve",
+              "url": "https://youtu.be/GMPjNA_fCj4"
+            }
+          ]
+        }
+      ],
+      "stills": [],
+      "records": [
+        {
+          "scenario": "累卵",
+          "date": ""
+        },
+        {
+          "scenario": "花に嵐、さよならだけが人生だ",
+          "date": "",
+          "ccfoliaUrl": "https://ccfolia.com/rooms/DUlRtLPpk"
+        }
+      ],
+      "relationship": {
+        "type": "バディ、師匠と弟子"
+      },
+      "songs": [
+        {
+          "title": "鬼ノ宴",
+          "artist": "友成空",
+          "url": "https://youtu.be/NFzyrPK9rtM"
+        }
+      ]
+    },
+    {
+      "id": "pair-import-4557130",
+      "scenario": "愛罠蜂",
+      "yomi": "あいわなびー",
+      "people": [
+        {
+          "gender": "男",
+          "eyes": "黒",
+          "hair": "黒",
+          "color": "#E6B422",
+          "family": "？？？",
+          "height": "184",
+          "name": "天ヶ谷　宏介",
+          "partnerAddress": "雄一郎くん、雄一郎",
+          "reading": "あまがや　こうすけ",
+          "colorName": "金色",
+          "dislikes": "予定が崩されること",
+          "label": "HO1",
+          "weight": "73",
+          "id": "char-import-4557130-1",
+          "likes": "自分の作ったお菓子、喜んでもらうこと",
+          "birthday": "12月23日",
+          "job": "パティシエ/オーナーシェフ",
+          "stats": {
+            "STR": 12,
+            "CON": 11,
+            "POW": 16,
+            "DEX": 13,
+            "APP": 13,
+            "SIZ": 16,
+            "INT": 16,
+            "EDU": 17
+          },
+          "csUrl": "https://iachara.com/view/4557130"
+        },
+        {
+          "gender": "男",
+          "eyes": "黒",
+          "hair": "黒",
+          "color": "#647B55",
+          "height": "172",
+          "name": "榊　雄一郎",
+          "partnerAddress": "天ヶ谷さん、オーナー",
+          "reading": "さかき ゆういちろう",
+          "colorName": "アイビーグリーン",
+          "dislikes": "運動、勉強（特に数学）",
+          "label": "HO2",
+          "weight": "76",
+          "id": "char-import-4557130-2",
+          "likes": "食べること、甘いもの、動物",
+          "birthday": "8月2日",
+          "job": "高校生",
+          "songs": [
+            {
+              "title": "Bitter",
+              "artist": "ロス",
+              "url": "https://youtu.be/59n9OmCXiio"
+            },
+            {
+              "title": "金星",
+              "artist": "女王蜂",
+              "url": "https://youtu.be/sOfieyM0SrA"
+            },
+            {
+              "title": "ワンルームシュガーライフ",
+              "artist": "ナナヲアカリ",
+              "url": "https://youtu.be/rnSsptZaYsM"
+            }
+          ],
+          "stats": {
+            "STR": 16,
+            "CON": 14,
+            "POW": 17,
+            "DEX": 13,
+            "APP": 10,
+            "SIZ": 14,
+            "INT": 14,
+            "EDU": 11
+          },
+          "age": "17",
+          "csUrl": "https://iachara.com/view/5126965"
+        }
+      ],
+      "relationship": {
+        "type": "雇用関係→恋人？"
+      },
+      "stills": [],
+      "records": []
+    },
+    {
+      "id": "pair-import-5154134",
+      "scenario": "SEVEN STARS＆PEACE",
+      "yomi": "せぶんすたーずあんどぴーす",
+      "people": [
+        {
+          "gender": "男",
+          "eyes": "金",
+          "hair": "黒",
+          "color": "#801F1F",
+          "height": "179",
+          "name": "辻　朔之介",
+          "partnerAddress": "ダーリン、匡也、きょーちゃん、きょうやくん",
+          "reading": "つじ さくのすけ",
+          "colorName": "ディープクリムゾン",
+          "dislikes": "苦いもの（コーヒーとかは平気）",
+          "label": "HO SEVEN STARS",
+          "weight": "76",
+          "id": "char-import-5154134-1",
+          "likes": "煙草、辛いもの、ラーメン",
+          "birthday": "3月13日",
+          "stats": {
+            "STR": 15,
+            "CON": 12,
+            "POW": 15,
+            "DEX": 12,
+            "APP": 13,
+            "SIZ": 14,
+            "INT": 16,
+            "EDU": 16
+          },
+          "age": "27",
+          "csUrl": "https://iachara.com/view/5154134",
+          "songs": [
+            {
+              "title": "ピースサイン",
+              "artist": "米津玄師",
+              "url": "https://youtu.be/9aJVr5tTTWk"
+            },
+            {
+              "title": "君じゃなきゃダメみたい",
+              "artist": "オーイシマサヨシ",
+              "url": "https://youtu.be/zwAOge0cXtc"
+            }
+          ]
+        },
+        {
+          "gender": "男",
+          "eyes": "エレクトリックブルー",
+          "hair": "プラチナ",
+          "color": "#7DF9FF",
+          "height": "177",
+          "name": "三篠　匡也",
+          "reading": "みすず　きょうや",
+          "colorName": "エレクトリックブルー",
+          "dislikes": "男、焼酎",
+          "label": "HO PEACE",
+          "weight": "61",
+          "id": "char-import-5154134-2",
+          "likes": "女の子、甘めのカクテル、煙草",
+          "birthday": "4月27日",
+          "stats": {
+            "STR": 9,
+            "CON": 10,
+            "POW": 13,
+            "DEX": 15,
+            "APP": 17,
+            "SIZ": 14,
+            "INT": 18,
+            "EDU": 13
+          },
+          "age": "22",
+          "csUrl": "https://iachara.com/view/5160674",
+          "partnerAddress": "サク",
+          "songs": [
+            {
+              "title": "ワールドイズマイン",
+              "artist": "ryo (supercell) feat. 初音ミク",
+              "url": "https://www.nicovideo.jp/watch/sm3504435"
+            }
+          ]
+        }
+      ],
+      "relationship": {
+        "type": "旅の相棒"
+      },
+      "stills": [],
+      "records": [],
+      "songs": [
+        {
+          "title": "白昼きみとドロン",
+          "artist": "ポップしなないで",
+          "url": "https://youtu.be/iVKKHNG0CzE"
+        },
+        {
+          "title": "共犯者",
+          "artist": "カラスヤサボウ feat. 鏡音リン",
+          "url": "https://youtu.be/COjBFFGNtT4"
+        },
+        {
+          "title": "ディジーディジー",
+          "artist": "蜂屋ななし feat. flower",
+          "url": "https://youtu.be/5iymwRXrkZA"
+        }
+      ]
+    },
+    {
+      "id": "pair-import-5384937",
+      "scenario": "同窓会",
+      "yomi": "どうそうかい",
+      "people": [
+        {
+          "id": "char-import-5384937-1",
+          "label": "KPC",
+          "name": "夏生　誉",
+          "csUrl": "https://iachara.com/view/5384937",
+          "reading": "なつき ほまれ",
+          "job": "メイクアップアーティスト",
+          "age": "28",
+          "gender": "男",
+          "height": "181",
+          "weight": "72",
+          "hair": "黒",
+          "eyes": "黒",
+          "birthday": "3月2日",
+          "color": "#008E83",
+          "likes": "オシャレ、コスメ、肉",
+          "dislikes": "炭酸、パクチー、だらしない人",
           "stats": {
             "STR": 13,
             "CON": 14,
             "POW": 15,
-            "DEX": 15,
-            "APP": 16,
-            "SIZ": 14,
+            "DEX": 17,
+            "APP": 14,
+            "SIZ": 15,
             "INT": 16,
-            "EDU": 15
+            "EDU": 14
           },
-          "age": "28歳",
-          "csUrl": "https://iachara.com/view/13387783"
+          "colorName": "ピーコックグリーン",
+          "partnerAddress": "小日向"
         },
         {
-          "color": "#A3BE6B",
-          "family": "父、母、姉",
-          "height": "173cm",
-          "name": "柚木　想",
-          "reading": "ユノキ　ソウ",
-          "dislikes": "ラノベ、刺激の強い食べ物(辛いものとか酸っぱいもの)",
+          "id": "char-import-5384937-2",
           "label": "PC",
-          "id": "d",
-          "image": "/images/柚木.png",
-          "quote": "",
-          "likes": "ミステリー小説、パン屋のサンドイッチ",
-          "birthday": "8月15日",
-          "job": "編集者",
+          "name": "小日向　涼宇",
+          "csUrl": "https://iachara.com/view/5210360",
+          "reading": "こひなた りょう",
+          "job": "高校教師(体育)",
+          "age": "28",
+          "gender": "男",
+          "height": "183",
+          "hair": "黒",
+          "eyes": "黒",
+          "birthday": "4月14日",
+          "likes": "カツ丼、体を動かすこと",
+          "dislikes": "にんじん、理科",
+          "family": "父、母、弟（2歳下）",
+          "color": "#8D93C8",
           "stats": {
-            "STR": 12,
-            "CON": 12,
+            "STR": 15,
+            "CON": 16,
             "POW": 14,
             "DEX": 12,
-            "APP": 14,
-            "SIZ": 12,
-            "INT": 13,
-            "EDU": 17
+            "APP": 12,
+            "SIZ": 15,
+            "INT": 15,
+            "EDU": 15
           },
-          "age": "28歳",
-          "csUrl": "https://iachara.com/view/12256482"
+          "colorName": "ウイスタリア",
+          "partnerAddress": "夏生くん"
         }
       ],
-      "scenario": "共感覚",
-      "tone": "blue",
-      "yomi": "きょうかんかく",
-      "pair": "七海×柚木",
-      "id": "pair-02",
-      "image": "/images/共感覚パネル.png",
-      "description": "「共感なんて、覚えないで」"
+      "stills": [],
+      "records": [],
+      "relationship": {
+        "type": "友達"
+      }
+    },
+    {
+      "id": "pair-import-5400538",
+      "scenario": "先生、もう僕達しかいませんよ。",
+      "yomi": "せんせいもうぼくたちしかいませんよ",
+      "people": [
+        {
+          "gender": "男",
+          "hair": "黒",
+          "color": "#70459B",
+          "height": "167",
+          "name": "高坂　政史",
+          "reading": "こうさか まさちか",
+          "colorName": "ロイヤルパープル",
+          "label": "KPC",
+          "weight": "56",
+          "id": "char-import-5400538-1",
+          "birthday": "7月24日",
+          "job": "学生",
+          "stats": {
+            "STR": 11,
+            "CON": 16,
+            "POW": 18,
+            "DEX": 14,
+            "APP": 17,
+            "SIZ": 11,
+            "INT": 15,
+            "EDU": 12
+          },
+          "age": "18",
+          "csUrl": "https://iachara.com/view/5400538",
+          "partnerAddress": "先生、清貴さん",
+          "eyes": "ロイヤルパープル",
+          "likes": "歌うこと",
+          "dislikes": "命令されること",
+          "songs": [
+            {
+              "title": "デーモンロード",
+              "artist": "Kanaria feat. 初音ミク",
+              "url": "https://youtu.be/L5t_TkogtDM"
+            },
+            {
+              "title": "ラヴィ",
+              "artist": "すりぃ feat. 鏡音レン",
+              "url": "https://youtu.be/mq88yUFdVng"
+            }
+          ]
+        },
+        {
+          "gender": "男",
+          "color": "#884898",
+          "family": "父、母（一人っ子）",
+          "height": "173",
+          "name": "泉　清貴",
+          "reading": "いずみ きよたか",
+          "dislikes": "世間話、ジャンクフード",
+          "label": "PC",
+          "id": "char-import-5400538-2",
+          "likes": "家、一人飯、喫煙席のある飲食店、焼き魚",
+          "birthday": "6月29日",
+          "job": "教師",
+          "stats": {
+            "STR": 13,
+            "CON": 5,
+            "POW": 8,
+            "DEX": 13,
+            "APP": 9,
+            "SIZ": 13,
+            "INT": 11,
+            "EDU": 16
+          },
+          "age": "37",
+          "csUrl": "https://iachara.com/view/5396626",
+          "colorName": "紫"
+        }
+      ],
+      "stills": [],
+      "records": [],
+      "relationship": {
+        "type": "生徒と教師、同居人"
+      }
+    },
+    {
+      "id": "pair-import-6763154",
+      "scenario": "プルガトリウムの夜",
+      "yomi": "ぷるがとりうむのよる",
+      "people": [
+        {
+          "gender": "男",
+          "height": "171",
+          "name": "神々廻　慶",
+          "reading": "ししば けい",
+          "dislikes": "酒、煙草、にんじん",
+          "label": "HO1",
+          "id": "char-import-6763154-1",
+          "likes": "からあげ、ブラックコーヒー",
+          "birthday": "3月26日",
+          "job": "刑事",
+          "stats": {
+            "STR": 55,
+            "CON": 70,
+            "POW": 65,
+            "DEX": 65,
+            "APP": 70,
+            "SIZ": 60,
+            "INT": 70,
+            "EDU": 90
+          },
+          "age": "34",
+          "csUrl": "https://iachara.com/view/6763154",
+          "color": "#CAE2C6",
+          "colorName": "シルバーグリーン",
+          "family": "父、母、弟（2歳下）、妹（3歳下）",
+          "partnerAddress": "龍迅"
+        },
+        {
+          "gender": "男",
+          "eyes": "黒",
+          "hair": "黒",
+          "color": "#B44740",
+          "height": "181",
+          "name": "鷲尾　龍迅",
+          "reading": "わしお りゅうじん",
+          "colorName": "燻んだ緋色",
+          "dislikes": "苦いもの、勉強、気の弱い人間、陽気な善性の人間",
+          "label": "HO2",
+          "weight": "78",
+          "id": "char-import-6763154-2",
+          "likes": "甘いもの、中華料理",
+          "birthday": "10月16日",
+          "job": "刑事",
+          "stats": {
+            "STR": 75,
+            "CON": 60,
+            "POW": 75,
+            "DEX": 70,
+            "APP": 60,
+            "SIZ": 70,
+            "INT": 80,
+            "EDU": 65
+          },
+          "age": "25",
+          "csUrl": "https://iachara.com/view/6874084"
+        }
+      ],
+      "stills": [],
+      "records": [],
+      "relationship": {
+        "type": "バディ"
+      }
     }
   ]
 }
