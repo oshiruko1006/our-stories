@@ -343,6 +343,11 @@ collections:
       name: scenario
       widget: string
       required: true
+    - label: ココフォリアURL
+      name: ccfoliaUrl
+      widget: string
+      required: false
+      hint: 'https://ccfolia.com/rooms/… のルームURL（任意）。公開サイトにリンクが表示されます。'
     - label: KPC
       name: kpc
       widget: string
