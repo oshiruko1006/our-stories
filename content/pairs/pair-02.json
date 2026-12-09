@@ -70,12 +70,12 @@
     {
       "gender": "男",
       "eyes": "若葉色",
-      "hair": "黒",
+      "hair": "緑がかった黒",
       "color": "#A3BE6B",
-      "family": "父、母、姉",
+      "family": "父、母、姉（4歳上）",
       "height": "173cm",
       "name": "柚木　想",
-      "reading": "ユノキ　ソウ",
+      "reading": "ゆのき そう",
       "dislikes": "ラノベ、刺激の強い食べ物(辛いものとか酸っぱいもの)",
       "label": "PC",
       "id": "d",
@@ -100,7 +100,7 @@
         "STR": 12,
         "CON": 12,
         "POW": 14,
-        "DEX": 12,
+        "DEX": 13,
         "APP": 14,
         "SIZ": 12,
         "INT": 13,
@@ -109,7 +109,8 @@
       "age": "28歳",
       "csUrl": "https://iachara.com/view/12256482",
       "colorName": "若葉色",
-      "partnerAddress": "七海くん"
+      "partnerAddress": "七海くん",
+      "weight": "62"
     }
   ],
   "songs": [

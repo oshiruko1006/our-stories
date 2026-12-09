@@ -164,12 +164,12 @@
         {
           "gender": "男",
           "eyes": "若葉色",
-          "hair": "黒",
+          "hair": "緑がかった黒",
           "color": "#A3BE6B",
-          "family": "父、母、姉",
+          "family": "父、母、姉（4歳上）",
           "height": "173cm",
           "name": "柚木　想",
-          "reading": "ユノキ　ソウ",
+          "reading": "ゆのき そう",
           "dislikes": "ラノベ、刺激の強い食べ物(辛いものとか酸っぱいもの)",
           "label": "PC",
           "id": "d",
@@ -194,7 +194,7 @@
             "STR": 12,
             "CON": 12,
             "POW": 14,
-            "DEX": 12,
+            "DEX": 13,
             "APP": 14,
             "SIZ": 12,
             "INT": 13,
@@ -203,7 +203,8 @@
           "age": "28歳",
           "csUrl": "https://iachara.com/view/12256482",
           "colorName": "若葉色",
-          "partnerAddress": "七海くん"
+          "partnerAddress": "七海くん",
+          "weight": "62"
         }
       ],
       "songs": [
@@ -997,7 +998,7 @@
           "gender": "男",
           "height": "169",
           "hair": "黒",
-          "eyes": "黒",
+          "eyes": "茶",
           "birthday": "10月14日",
           "likes": "チンチラ、弓道、ハンバーガー",
           "dislikes": "生魚、過度に騒がしい場所、人を待たせること",
@@ -1013,7 +1014,8 @@
             "EDU": 10
           },
           "colorName": "セピア",
-          "family": "父、母、チンチラ（大福）"
+          "family": "父、母、チンチラ（大福）",
+          "weight": "57"
         }
       ],
       "stills": [],
@@ -1026,8 +1028,8 @@
       "people": [
         {
           "gender": "女",
-          "eyes": "ピンク",
-          "hair": "ピンク",
+          "eyes": "紫",
+          "hair": "薄ピンク",
           "color": "#FFE4E1",
           "family": "なし",
           "height": "158",
@@ -1037,7 +1039,7 @@
           "colorName": "ミスティローズ",
           "dislikes": "勉強、教祖らしく大人しくしていること",
           "label": "HO1",
-          "weight": "56",
+          "weight": "49",
           "id": "char-import-14694192-1",
           "likes": "花、お喋り",
           "birthday": "9月12日",
@@ -1143,12 +1145,12 @@
           "gender": "男",
           "eyes": "黒",
           "hair": "ピンク",
-          "color": "#FEC7EB",
+          "color": "#DE82A7",
           "height": "172",
           "name": "朝比奈　依和",
           "reading": "あさひな いより",
           "label": "PC2",
-          "weight": "63",
+          "weight": "59",
           "id": "char-import-2581844-2",
           "birthday": "5月31日",
           "job": "フリーター",
@@ -1171,7 +1173,11 @@
           },
           "age": "25",
           "csUrl": "https://iachara.com/view/2557883",
-          "partnerAddress": "右京"
+          "partnerAddress": "右京",
+          "colorName": "ロータスピンク",
+          "likes": "ネットサーフィン、ゲーム、右京の話",
+          "dislikes": "勉強、茄子",
+          "family": "父、母、兄（6歳上）"
         }
       ],
       "songs": [
@@ -1434,7 +1440,8 @@
           ],
           "color": "#F28500",
           "colorName": "タンジェリン",
-          "dislikes": "特になし"
+          "dislikes": "特になし",
+          "weight": "58"
         },
         {
           "id": "char-import-3118657-2",
@@ -1560,7 +1567,10 @@
             "EDU": 16
           },
           "age": "35",
-          "csUrl": "https://iachara.com/view/3430112"
+          "csUrl": "https://iachara.com/view/3430112",
+          "weight": "78",
+          "hair": "赤みのある黒",
+          "eyes": "黒"
         },
         {
           "gender": "男",
@@ -1754,11 +1764,11 @@
           "colorName": "金色",
           "dislikes": "予定が崩されること",
           "label": "HO1",
-          "weight": "73",
+          "weight": "77",
           "id": "char-import-4557130-1",
           "likes": "自分の作ったお菓子、喜んでもらうこと",
           "birthday": "12月23日",
-          "job": "パティシエ/オーナーシェフ",
+          "job": "オーナーシェフ",
           "stats": {
             "STR": 12,
             "CON": 11,
@@ -1840,9 +1850,9 @@
           "partnerAddress": "ダーリン、匡也、きょーちゃん、きょうやくん",
           "reading": "つじ さくのすけ",
           "colorName": "ディープクリムゾン",
-          "dislikes": "苦いもの（コーヒーとかは平気）",
+          "dislikes": "苦いもの（コーヒーは飲める）",
           "label": "HO SEVEN STARS",
-          "weight": "76",
+          "weight": "72",
           "id": "char-import-5154134-1",
           "likes": "煙草、辛いもの、ラーメン",
           "birthday": "3月13日",
@@ -1869,7 +1879,8 @@
               "artist": "オーイシマサヨシ",
               "url": "https://youtu.be/zwAOge0cXtc"
             }
-          ]
+          ],
+          "family": "祖父、父、母"
         },
         {
           "gender": "男",
@@ -2125,7 +2136,10 @@
           "color": "#CAE2C6",
           "colorName": "シルバーグリーン",
           "family": "父、母、弟（2歳下）、妹（3歳下）",
-          "partnerAddress": "龍迅"
+          "partnerAddress": "龍迅",
+          "weight": "74",
+          "hair": "黒",
+          "eyes": "黒"
         },
         {
           "gender": "男",
