@@ -29,7 +29,10 @@
       "color": "#CAE2C6",
       "colorName": "シルバーグリーン",
       "family": "父、母、弟（2歳下）、妹（3歳下）",
-      "partnerAddress": "龍迅"
+      "partnerAddress": "龍迅",
+      "weight": "74",
+      "hair": "黒",
+      "eyes": "黒"
     },
     {
       "gender": "男",

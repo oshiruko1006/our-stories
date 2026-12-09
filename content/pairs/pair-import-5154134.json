@@ -13,9 +13,9 @@
       "partnerAddress": "ダーリン、匡也、きょーちゃん、きょうやくん",
       "reading": "つじ さくのすけ",
       "colorName": "ディープクリムゾン",
-      "dislikes": "苦いもの（コーヒーとかは平気）",
+      "dislikes": "苦いもの（コーヒーは飲める）",
       "label": "HO SEVEN STARS",
-      "weight": "76",
+      "weight": "72",
       "id": "char-import-5154134-1",
       "likes": "煙草、辛いもの、ラーメン",
       "birthday": "3月13日",
@@ -42,7 +42,8 @@
           "artist": "オーイシマサヨシ",
           "url": "https://youtu.be/zwAOge0cXtc"
         }
-      ]
+      ],
+      "family": "祖父、父、母"
     },
     {
       "gender": "男",

@@ -49,12 +49,12 @@
       "gender": "男",
       "eyes": "黒",
       "hair": "ピンク",
-      "color": "#FEC7EB",
+      "color": "#DE82A7",
       "height": "172",
       "name": "朝比奈　依和",
       "reading": "あさひな いより",
       "label": "PC2",
-      "weight": "63",
+      "weight": "59",
       "id": "char-import-2581844-2",
       "birthday": "5月31日",
       "job": "フリーター",
@@ -77,7 +77,11 @@
       },
       "age": "25",
       "csUrl": "https://iachara.com/view/2557883",
-      "partnerAddress": "右京"
+      "partnerAddress": "右京",
+      "colorName": "ロータスピンク",
+      "likes": "ネットサーフィン、ゲーム、右京の話",
+      "dislikes": "勉強、茄子",
+      "family": "父、母、兄（6歳上）"
     }
   ],
   "songs": [
