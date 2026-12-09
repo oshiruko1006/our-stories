@@ -15,7 +15,7 @@
       "dislikes": "はっきりしないこと、煙草",
       "crop": "{\"x\":-21.67,\"y\":25,\"z\":1.47}",
       "label": "HO1",
-      "weight": "81",
+      "weight": "87",
       "id": "char-lqqkghtchvhjbmkoof23jhhkfm",
       "image": "/images/紡久.png",
       "likes": "真っ直ぐな人間、和食",
@@ -65,7 +65,7 @@
         }
       ],
       "csUrl": "https://iachara.com/view/3055546",
-      "partnerAddress": "御門、あんた",
+      "partnerAddress": "あんた、御門",
       "colorName": "海松色",
       "family": "父、母"
     },

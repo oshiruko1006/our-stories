@@ -5,7 +5,7 @@
   "people": [
     {
       "gender": "男",
-      "eyes": "ピンク",
+      "eyes": "ローズピンク",
       "hair": "白",
       "color": "#E03D6A",
       "height": "149",
@@ -30,7 +30,8 @@
       "colorName": "ラズベリーロゼ",
       "likes": "子供、食事",
       "dislikes": "人道に反すること",
-      "family": "なし"
+      "family": "なし",
+      "weight": "40"
     },
     {
       "gender": "男",
