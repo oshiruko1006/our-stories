@@ -55,7 +55,7 @@
       "dislikes": "世間話、ジャンクフード",
       "label": "PC",
       "id": "char-import-5400538-2",
-      "likes": "家、一人飯、喫煙席のある飲食店、焼き魚",
+      "likes": "家、喫煙席のある飲食店、焼き魚",
       "birthday": "6月29日",
       "job": "教師",
       "stats": {
@@ -70,7 +70,11 @@
       },
       "age": "37",
       "csUrl": "https://iachara.com/view/5396626",
-      "colorName": "紫"
+      "colorName": "紫",
+      "weight": "64",
+      "hair": "黒",
+      "eyes": "黒",
+      "partnerAddress": "政史"
     }
   ],
   "stills": [],

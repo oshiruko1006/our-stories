@@ -52,13 +52,13 @@
     },
     {
       "gender": "男",
-      "eyes": "黒",
-      "hair": "茶",
+      "eyes": "焦茶",
+      "hair": "赤茶",
       "color": "#A25768",
       "family": "父、母",
       "height": "175cm",
       "name": "村瀬　肇",
-      "reading": "ムラセ　ハジメ",
+      "reading": "むらせ はじめ",
       "dislikes": "ミーハー、天才",
       "label": "HO秀才",
       "id": "e",
@@ -80,7 +80,8 @@
       "age": "28歳",
       "csUrl": "https://iachara.com/view/5911318",
       "partnerAddress": "お前、あんた",
-      "colorName": "浅蘇芳"
+      "colorName": "浅蘇芳",
+      "weight": "60"
     }
   ],
   "stills": [

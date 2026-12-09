@@ -52,7 +52,7 @@
       "birthday": "3月13日",
       "likes": "栗しぐれ、かりんとう、ぶり大根",
       "dislikes": "海外のスパイス系の料理",
-      "color": "#FCC800",
+      "color": "#ED6D3D",
       "stats": {
         "STR": 16,
         "CON": 16,
@@ -63,15 +63,18 @@
         "INT": 11,
         "EDU": 15
       },
-      "colorName": "向日葵色",
-      "partnerAddress": "蛇目さん、センパイ",
+      "colorName": "柿色",
+      "partnerAddress": "センパイ、蛇目さん",
       "songs": [
         {
           "title": "ひたむき",
           "artist": "SUPER BEAVER",
           "url": "https://youtu.be/rOheZgDIPUs"
         }
-      ]
+      ],
+      "hair": "ブロンド",
+      "eyes": "ヘーゼル",
+      "family": "なし"
     }
   ],
   "stills": [],

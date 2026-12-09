@@ -47,7 +47,7 @@
         {
           "gender": "男",
           "hair": "朱",
-          "color": "#FF5722",
+          "color": "#EA5506",
           "family": "妹",
           "height": "167cm",
           "name": "楪",
@@ -58,15 +58,15 @@
               "title": "傘無し"
             }
           ],
-          "colorName": "ディープオレンジ",
-          "dislikes": "",
+          "colorName": "赤橙",
+          "dislikes": "力仕事、野宿",
           "crop": "{\"x\":-9.72,\"y\":15.56,\"z\":1.13}",
           "label": "HO2",
-          "weight": "58",
+          "weight": "57",
           "id": "b",
           "image": "/images/楪_傘有.webp",
           "quote": "",
-          "likes": "",
+          "likes": "調薬、妹、人情",
           "birthday": "8月20日",
           "job": "薬師",
           "stats": {
@@ -81,7 +81,8 @@
           },
           "age": "30歳",
           "csUrl": "https://iachara.com/view/5628120",
-          "partnerAddress": "千草"
+          "partnerAddress": "千草",
+          "eyes": "青緑"
         }
       ],
       "stills": [],
@@ -396,13 +397,13 @@
         },
         {
           "gender": "男",
-          "eyes": "黒",
-          "hair": "茶",
+          "eyes": "焦茶",
+          "hair": "赤茶",
           "color": "#A25768",
           "family": "父、母",
           "height": "175cm",
           "name": "村瀬　肇",
-          "reading": "ムラセ　ハジメ",
+          "reading": "むらせ はじめ",
           "dislikes": "ミーハー、天才",
           "label": "HO秀才",
           "id": "e",
@@ -424,7 +425,8 @@
           "age": "28歳",
           "csUrl": "https://iachara.com/view/5911318",
           "partnerAddress": "お前、あんた",
-          "colorName": "浅蘇芳"
+          "colorName": "浅蘇芳",
+          "weight": "60"
         }
       ],
       "stills": [
@@ -506,7 +508,7 @@
           "dislikes": "はっきりしないこと、煙草",
           "crop": "{\"x\":-21.67,\"y\":25,\"z\":1.47}",
           "label": "HO1",
-          "weight": "81",
+          "weight": "87",
           "id": "char-lqqkghtchvhjbmkoof23jhhkfm",
           "image": "/images/紡久.png",
           "likes": "真っ直ぐな人間、和食",
@@ -556,7 +558,7 @@
             }
           ],
           "csUrl": "https://iachara.com/view/3055546",
-          "partnerAddress": "御門、あんた",
+          "partnerAddress": "あんた、御門",
           "colorName": "海松色",
           "family": "父、母"
         },
@@ -777,7 +779,10 @@
           "csUrl": "https://iachara.com/view/3693558",
           "colorName": "薄萌葱",
           "birthday": "11月15日",
-          "partnerAddress": "鏡夜さん"
+          "partnerAddress": "鏡夜さん",
+          "weight": "59",
+          "hair": "アッシュベージュ",
+          "eyes": "アッシュベージュ"
         }
       ],
       "stills": [],
@@ -803,7 +808,7 @@
       "people": [
         {
           "gender": "男",
-          "eyes": "ピンク",
+          "eyes": "ローズピンク",
           "hair": "白",
           "color": "#E03D6A",
           "height": "149",
@@ -828,7 +833,8 @@
           "colorName": "ラズベリーロゼ",
           "likes": "子供、食事",
           "dislikes": "人道に反すること",
-          "family": "なし"
+          "family": "なし",
+          "weight": "40"
         },
         {
           "gender": "男",
@@ -921,7 +927,7 @@
           "birthday": "3月13日",
           "likes": "栗しぐれ、かりんとう、ぶり大根",
           "dislikes": "海外のスパイス系の料理",
-          "color": "#FCC800",
+          "color": "#ED6D3D",
           "stats": {
             "STR": 16,
             "CON": 16,
@@ -932,15 +938,18 @@
             "INT": 11,
             "EDU": 15
           },
-          "colorName": "向日葵色",
-          "partnerAddress": "蛇目さん、センパイ",
+          "colorName": "柿色",
+          "partnerAddress": "センパイ、蛇目さん",
           "songs": [
             {
               "title": "ひたむき",
               "artist": "SUPER BEAVER",
               "url": "https://youtu.be/rOheZgDIPUs"
             }
-          ]
+          ],
+          "hair": "ブロンド",
+          "eyes": "ヘーゼル",
+          "family": "なし"
         }
       ],
       "stills": [],
@@ -1240,7 +1249,8 @@
           "partnerAddress": "磨墨",
           "likes": "酒、読書、家",
           "dislikes": "冬、お化け屋敷",
-          "family": "父、母、兄（4歳上）"
+          "family": "父、母、兄（4歳上）",
+          "weight": "58"
         },
         {
           "gender": "男",
@@ -1652,7 +1662,8 @@
           },
           "colorName": "花色",
           "partnerAddress": "燻さん",
-          "family": "父、母、妹（4歳下）"
+          "family": "父、母、妹（4歳下）",
+          "weight": "49"
         },
         {
           "id": "char-import-4329269-2",
@@ -1983,7 +1994,8 @@
             "EDU": 15
           },
           "colorName": "ウイスタリア",
-          "partnerAddress": "夏生くん"
+          "partnerAddress": "夏生くん",
+          "weight": "81"
         }
       ],
       "stills": [],
@@ -2054,7 +2066,7 @@
           "dislikes": "世間話、ジャンクフード",
           "label": "PC",
           "id": "char-import-5400538-2",
-          "likes": "家、一人飯、喫煙席のある飲食店、焼き魚",
+          "likes": "家、喫煙席のある飲食店、焼き魚",
           "birthday": "6月29日",
           "job": "教師",
           "stats": {
@@ -2069,7 +2081,11 @@
           },
           "age": "37",
           "csUrl": "https://iachara.com/view/5396626",
-          "colorName": "紫"
+          "colorName": "紫",
+          "weight": "64",
+          "hair": "黒",
+          "eyes": "黒",
+          "partnerAddress": "政史"
         }
       ],
       "stills": [],
